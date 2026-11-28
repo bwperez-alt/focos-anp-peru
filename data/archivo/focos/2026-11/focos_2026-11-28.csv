@@ -10,3 +10,12 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-11-28,01:29,2026-11-28,629,-8.00212,-74.94065,VIIRS NOAA-20,NRT,1.83,nominal,N,Loreto,Fuera de ANP,,,False,True
 2026-11-28,01:29,2026-11-28,629,-8.53228,-75.26328,VIIRS NOAA-20,NRT,0.88,nominal,N,Ucayali,Fuera de ANP,,,False,True
 2026-11-28,01:31,2026-11-28,631,-13.24367,-76.29832,VIIRS NOAA-20,NRT,0.9,nominal,N,Lima,Fuera de ANP,,,False,True
+2026-11-28,13:06,2026-11-28,1806,-12.73884,-69.65062,VIIRS NOAA-21,NRT,2.45,baja,D,Madre de Dios,Fuera de ANP,,,False,False
+2026-11-28,13:06,2026-11-28,1806,-12.69307,-70.31952,VIIRS NOAA-21,NRT,6.23,baja,D,Madre de Dios,Fuera de ANP,,,False,False
+2026-11-28,13:06,2026-11-28,1806,-11.44762,-69.52717,VIIRS NOAA-21,NRT,4.75,nominal,D,Madre de Dios,Fuera de ANP,,,False,True
+2026-11-28,13:06,2026-11-28,1806,-12.18612,-75.06871,VIIRS NOAA-21,NRT,7.85,nominal,D,Junin,Fuera de ANP,,,False,True
+2026-11-28,13:06,2026-11-28,1806,-13.74937,-73.64757,VIIRS NOAA-21,NRT,6.02,nominal,D,Apurimac,Fuera de ANP,,,False,True
+2026-11-28,13:08,2026-11-28,1808,-8.09373,-74.84645,VIIRS NOAA-21,NRT,6.19,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-11-28,13:08,2026-11-28,1808,-8.41558,-78.89405,VIIRS NOAA-21,NRT,3.9,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-11-28,13:08,2026-11-28,1808,-7.072,-76.43745,VIIRS NOAA-21,NRT,7.45,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-11-28,13:08,2026-11-28,1808,-6.9446,-76.43002,VIIRS NOAA-21,NRT,6.23,nominal,D,San Martin,Fuera de ANP,,,False,True
