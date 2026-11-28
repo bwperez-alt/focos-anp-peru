@@ -19,3 +19,26 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-11-28,13:08,2026-11-28,1808,-8.41558,-78.89405,VIIRS NOAA-21,NRT,3.9,nominal,D,La Libertad,Fuera de ANP,,,False,True
 2026-11-28,13:08,2026-11-28,1808,-7.072,-76.43745,VIIRS NOAA-21,NRT,7.45,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
 2026-11-28,13:08,2026-11-28,1808,-6.9446,-76.43002,VIIRS NOAA-21,NRT,6.23,nominal,D,San Martin,Fuera de ANP,,,False,True
+2026-11-28,14:04,2026-11-28,1904,-11.47396,-70.97828,VIIRS NOAA-20,NRT,1.04,nominal,D,Madre de Dios,Zona de amortiguamiento,Parque Nacional Alto Purús,Zona de amortiguamiento,False,True
+2026-11-28,14:04,2026-11-28,1904,-11.46293,-76.02555,VIIRS NOAA-20,NRT,3.4,nominal,D,Junin,Fuera de ANP,,,False,True
+2026-11-28,14:04,2026-11-28,1904,-11.45889,-76.02604,VIIRS NOAA-20,NRT,3.4,nominal,D,Junin,Fuera de ANP,,,False,True
+2026-11-28,14:04,2026-11-28,1904,-10.96046,-75.65225,VIIRS NOAA-20,NRT,4.43,nominal,D,Junin,Fuera de ANP,,,False,True
+2026-11-28,14:04,2026-11-28,1904,-9.05781,-78.60278,VIIRS NOAA-20,NRT,3.07,nominal,D,Ancash,Fuera de ANP,,,True,False
+2026-11-28,14:04,2026-11-28,1904,-9.03341,-78.54299,VIIRS NOAA-20,NRT,6.21,nominal,D,Ancash,Fuera de ANP,,,False,True
+2026-11-28,14:04,2026-11-28,1904,-8.97922,-78.51298,VIIRS NOAA-20,NRT,9.21,nominal,D,Ancash,Fuera de ANP,,,False,True
+2026-11-28,14:04,2026-11-28,1904,-8.97988,-78.51712,VIIRS NOAA-20,NRT,7.21,nominal,D,Ancash,Fuera de ANP,,,False,True
+2026-11-28,14:04,2026-11-28,1904,-8.44164,-78.89246,VIIRS NOAA-20,NRT,2.21,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-11-28,14:04,2026-11-28,1904,-7.66168,-79.22175,VIIRS NOAA-20,NRT,4.31,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-11-28,14:04,2026-11-28,1904,-7.14212,-76.52185,VIIRS NOAA-20,NRT,3.71,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-11-28,14:04,2026-11-28,1904,-7.14277,-76.5257,VIIRS NOAA-20,NRT,3.71,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-11-28,14:04,2026-11-28,1904,-7.14508,-76.52189,VIIRS NOAA-20,NRT,2.57,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-11-28,14:04,2026-11-28,1904,-7.07504,-76.43513,VIIRS NOAA-20,NRT,42.51,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-11-28,14:04,2026-11-28,1904,-7.06075,-76.45281,VIIRS NOAA-20,NRT,7.31,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-11-28,14:04,2026-11-28,1904,-7.49315,-79.53088,VIIRS NOAA-20,NRT,2.04,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-11-28,14:04,2026-11-28,1904,-6.95734,-76.30102,VIIRS NOAA-20,NRT,9.84,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-11-28,14:04,2026-11-28,1904,-7.32324,-79.39263,VIIRS NOAA-20,NRT,7.69,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-11-28,14:04,2026-11-28,1904,-7.32035,-79.39713,VIIRS NOAA-20,NRT,7.69,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-11-28,14:06,2026-11-28,1906,-6.70652,-79.86074,VIIRS NOAA-20,NRT,5.93,nominal,D,Lambayeque,Fuera de ANP,,,False,True
+2026-11-28,14:06,2026-11-28,1906,-6.70713,-79.86458,VIIRS NOAA-20,NRT,3.65,nominal,D,Lambayeque,Fuera de ANP,,,False,True
+2026-11-28,14:06,2026-11-28,1906,-6.7047,-79.86076,VIIRS NOAA-20,NRT,5.19,nominal,D,Lambayeque,Fuera de ANP,,,False,True
+2026-11-28,14:06,2026-11-28,1906,-6.70529,-79.86461,VIIRS NOAA-20,NRT,5.81,nominal,D,Lambayeque,Fuera de ANP,,,False,True
