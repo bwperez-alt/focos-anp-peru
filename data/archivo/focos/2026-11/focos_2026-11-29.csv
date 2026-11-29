@@ -4,3 +4,14 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-11-29,01:52,2026-11-29,652,-7.92927,-79.29774,VIIRS NOAA-21,NRT,3.93,nominal,N,La Libertad,Fuera de ANP,,,False,True
 2026-11-29,01:52,2026-11-29,652,-7.92995,-79.29317,VIIRS NOAA-21,NRT,3.93,nominal,N,La Libertad,Fuera de ANP,,,False,True
 2026-11-29,01:52,2026-11-29,652,-9.0568,-78.60168,VIIRS NOAA-21,NRT,2.67,nominal,N,Ancash,Fuera de ANP,,,True,False
+2026-11-29,12:45,2026-11-29,1745,-16.67048,-71.19324,VIIRS NOAA-21,NRT,1.68,nominal,D,Moquegua,Fuera de ANP,,,False,True
+2026-11-29,12:45,2026-11-29,1745,-14.43113,-74.00243,VIIRS NOAA-21,NRT,5.58,nominal,D,Ayacucho,Fuera de ANP,,,False,True
+2026-11-29,12:45,2026-11-29,1745,-13.85838,-73.0312,VIIRS NOAA-21,NRT,5.02,nominal,D,Apurimac,Fuera de ANP,,,False,True
+2026-11-29,12:45,2026-11-29,1745,-13.70627,-75.339,VIIRS NOAA-21,NRT,9.51,nominal,D,Huancavelica,Fuera de ANP,,,False,True
+2026-11-29,12:47,2026-11-29,1747,-10.29149,-76.54029,VIIRS NOAA-21,NRT,7.48,nominal,D,Huanuco,Fuera de ANP,,,False,True
+2026-11-29,12:47,2026-11-29,1747,-8.37349,-73.71362,VIIRS NOAA-21,NRT,1.61,nominal,D,Ucayali,Dentro de ANP,Área de Conservación Regional Comunal Alto Tamaya - Abujao,Área de Conservación Regional,False,True
+2026-11-29,12:47,2026-11-29,1747,-8.07362,-74.97554,VIIRS NOAA-21,NRT,20.98,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-11-29,12:47,2026-11-29,1747,-8.0673,-74.97221,VIIRS NOAA-21,NRT,20.98,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-11-29,12:47,2026-11-29,1747,-8.06783,-74.97627,VIIRS NOAA-21,NRT,20.98,baja,D,Ucayali,Fuera de ANP,,,False,False
+2026-11-29,12:47,2026-11-29,1747,-7.38541,-75.19373,VIIRS NOAA-21,NRT,5.27,nominal,D,Loreto,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-11-29,12:47,2026-11-29,1747,-6.90364,-76.27128,VIIRS NOAA-21,NRT,12.01,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
