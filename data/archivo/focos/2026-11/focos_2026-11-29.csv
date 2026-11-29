@@ -1,0 +1,3 @@
+fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confianza,daynight,departamento,zona,area,categoria,persistente,valido
+2026-11-29,01:09,2026-11-29,609,-12.74648,-70.0706,VIIRS NOAA-20,NRT,1.98,nominal,N,Madre de Dios,Fuera de ANP,,,False,True
+2026-11-29,01:09,2026-11-29,609,-13.59731,-71.72579,VIIRS NOAA-20,NRT,1.17,nominal,N,Cusco,Fuera de ANP,,,False,True
