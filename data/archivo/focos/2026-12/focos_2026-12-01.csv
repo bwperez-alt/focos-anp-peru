@@ -1,0 +1,11 @@
+fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confianza,daynight,departamento,zona,area,categoria,persistente,valido
+2026-12-01,13:06,2026-12-01,1806,-14.30857,-71.61462,VIIRS NOAA-20,NRT,2.04,nominal,D,Cusco,Fuera de ANP,,,False,True
+2026-12-01,13:06,2026-12-01,1806,-13.71403,-76.06681,VIIRS NOAA-20,NRT,10.26,nominal,D,Ica,Fuera de ANP,,,False,True
+2026-12-01,13:06,2026-12-01,1806,-13.71376,-76.06595,VIIRS NOAA-20,NRT,8.14,nominal,D,Ica,Fuera de ANP,,,False,True
+2026-12-01,13:08,2026-12-01,1808,-9.34905,-73.57748,VIIRS NOAA-20,NRT,4.3,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-01,13:08,2026-12-01,1808,-9.33324,-73.59282,VIIRS NOAA-20,NRT,3.66,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-01,13:08,2026-12-01,1808,-9.3331,-73.59552,VIIRS NOAA-20,NRT,4.44,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-01,13:08,2026-12-01,1808,-9.03017,-73.54013,VIIRS NOAA-20,NRT,4.2,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-01,13:08,2026-12-01,1808,-7.14392,-76.51089,VIIRS NOAA-20,NRT,1.69,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-01,13:08,2026-12-01,1808,-7.04309,-76.55836,VIIRS NOAA-20,NRT,4.27,nominal,D,San Martin,Fuera de ANP,,,False,True
+2026-12-01,13:08,2026-12-01,1808,-7.0423,-76.55962,VIIRS NOAA-20,NRT,2.92,nominal,D,San Martin,Fuera de ANP,,,False,True
