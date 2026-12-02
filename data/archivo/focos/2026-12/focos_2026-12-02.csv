@@ -4,3 +4,9 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-02,01:54,2026-12-02,654,-7.97238,-74.95041,VIIRS NOAA-20,NRT,2.2,nominal,N,Loreto,Fuera de ANP,,,False,True
 2026-12-02,12:49,2026-12-02,1749,-8.09488,-74.83405,VIIRS NOAA-20,NRT,11.75,nominal,D,Ucayali,Fuera de ANP,,,False,True
 2026-12-02,12:49,2026-12-02,1749,-8.09348,-74.8351,VIIRS NOAA-20,NRT,14.36,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-02,14:29,2026-12-02,1929,-7.16572,-76.49919,VIIRS NOAA-20,NRT,11.01,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-02,14:29,2026-12-02,1929,-7.16665,-76.50426,VIIRS NOAA-20,NRT,7.8,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-02,14:29,2026-12-02,1929,-7.18653,-79.48127,VIIRS NOAA-20,NRT,2.1,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-02,14:29,2026-12-02,1929,-7.16449,-79.38596,VIIRS NOAA-20,NRT,2.63,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-02,14:29,2026-12-02,1929,-6.71027,-79.78302,VIIRS NOAA-20,NRT,9.75,nominal,D,Lambayeque,Fuera de ANP,,,False,True
+2026-12-02,14:29,2026-12-02,1929,-6.7108,-79.78614,VIIRS NOAA-20,NRT,14.16,nominal,D,Lambayeque,Fuera de ANP,,,False,True
