@@ -1,3 +1,4 @@
 fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confianza,daynight,departamento,zona,area,categoria,persistente,valido
 2026-12-02,00:57,2026-12-02,557,-8.06607,-74.90188,VIIRS NOAA-21,NRT,1.11,nominal,N,Loreto,Fuera de ANP,,,False,True
 2026-12-02,00:57,2026-12-02,557,-8.67067,-74.72276,VIIRS NOAA-21,NRT,1.73,nominal,N,Huanuco,Fuera de ANP,,,False,True
+2026-12-02,01:54,2026-12-02,654,-7.97238,-74.95041,VIIRS NOAA-20,NRT,2.2,nominal,N,Loreto,Fuera de ANP,,,False,True
