@@ -10,3 +10,7 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-02,14:29,2026-12-02,1929,-7.16449,-79.38596,VIIRS NOAA-20,NRT,2.63,nominal,D,La Libertad,Fuera de ANP,,,False,True
 2026-12-02,14:29,2026-12-02,1929,-6.71027,-79.78302,VIIRS NOAA-20,NRT,9.75,nominal,D,Lambayeque,Fuera de ANP,,,False,True
 2026-12-02,14:29,2026-12-02,1929,-6.7108,-79.78614,VIIRS NOAA-20,NRT,14.16,nominal,D,Lambayeque,Fuera de ANP,,,False,True
+2026-12-02,14:29,2026-12-02,1929,-10.01823,-77.95438,VIIRS NOAA-20,NRT,1.9,nominal,D,Ancash,Fuera de ANP,,,False,True
+2026-12-02,14:29,2026-12-02,1929,-8.92294,-78.5443,VIIRS NOAA-20,NRT,4.49,nominal,D,Ancash,Fuera de ANP,,,False,True
+2026-12-02,14:29,2026-12-02,1929,-8.16213,-75.33051,VIIRS NOAA-20,NRT,6.01,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-02,14:29,2026-12-02,1929,-8.15789,-75.32677,VIIRS NOAA-20,NRT,13.07,nominal,D,Ucayali,Fuera de ANP,,,False,True

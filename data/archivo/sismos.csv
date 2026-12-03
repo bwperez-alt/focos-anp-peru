@@ -38,6 +38,7 @@ t,lat,lon,mag,prof_km,ref,anp_cercana,dist_anp_km,url,fuente
 2026-10-30 12:52,-17.947,-69.657,4.4,150,"37 km ESE of Palca, Peru",Zona Reservada Reserva Paisajística Cerro Khapia,184,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tudc,USGS
 2026-11-07 12:17,-1.851,-81.144,4.7,10,"45 km NNW of Salinas, Ecuador",Reserva Nacional Mar Tropical de Grau,187,https://earthquake.usgs.gov/earthquakes/eventpage/us7000twt8,USGS
 2026-11-22 16:35,-10.835,-76.017,5.4,117,"9 km N of Carhuamayo, Peru",Reserva Nacional de Junín,23,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucuf,USGS
+2026-11-02 10:28,-10.135,-78.544,5.1,55,"43 km W of Huarmey, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Culebras",39,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tuxg,USGS
 2026-11-24 17:36,-15.384,-75.766,4.5,10,"64 km W of San Juan, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta San Juan",60,https://earthquake.usgs.gov/earthquakes/eventpage/us6000udcc,USGS
 2026-11-22 16:35,-10.902,-75.999,5.4,114,"4 km ENE of Carhuamayo, Peru",Reserva Nacional de Junín,18,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucuf,USGS
 2026-11-22 00:51,-10.796,-75.963,5.0,108,"15 km NNE of Carhuamayo, Peru",Reserva Nacional de Junín,30,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucqu,USGS
@@ -63,4 +64,3 @@ t,lat,lon,mag,prof_km,ref,anp_cercana,dist_anp_km,url,fuente
 2026-11-07 12:17,-1.919,-81.062,4.7,10,"34 km NNW of Salinas, Ecuador",Reserva Nacional Mar Tropical de Grau,180,https://earthquake.usgs.gov/earthquakes/eventpage/us7000twt8,USGS
 2026-11-07 00:36,-9.906,-75.854,4.3,113,"32 km ESE of Churubamba, Peru",Parque Nacional de Tingo María,61,https://earthquake.usgs.gov/earthquakes/eventpage/us7000twqe,USGS
 2026-11-05 20:10,-8.009,-74.384,4.1,147,"45 km NNE of Pucallpa, Peru",Parque Nacional Sierra del Divisor,107,https://earthquake.usgs.gov/earthquakes/eventpage/us7000twdy,USGS
-2026-11-02 10:28,-10.135,-78.544,5.1,55,"43 km W of Huarmey, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Culebras",39,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tuxg,USGS
