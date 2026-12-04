@@ -3,6 +3,11 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-04,00:20,2026-12-04,520,-17.49362,-71.36258,VIIRS NOAA-21,NRT,2.91,nominal,N,Moquegua,Fuera de ANP,,,True,False
 2026-12-04,00:20,2026-12-04,520,-17.49446,-71.35854,VIIRS NOAA-21,NRT,2.91,nominal,N,Moquegua,Fuera de ANP,,,True,False
 2026-12-04,00:20,2026-12-04,520,-17.49975,-71.35986,VIIRS NOAA-21,NRT,1.55,nominal,N,Moquegua,Fuera de ANP,,,False,True
+2026-12-04,01:14,2026-12-04,614,-3.95172,-71.35278,VIIRS NOAA-20,NRT,0.59,nominal,N,Loreto,Fuera de ANP,,,False,True
+2026-12-04,01:16,2026-12-04,616,-7.31468,-77.86765,VIIRS NOAA-20,NRT,2.76,nominal,N,Cajamarca,Fuera de ANP,,,False,True
+2026-12-04,01:18,2026-12-04,618,-17.48915,-71.3594,VIIRS NOAA-20,NRT,14.6,nominal,N,Moquegua,Fuera de ANP,,,True,False
+2026-12-04,01:18,2026-12-04,618,-17.49271,-71.35985,VIIRS NOAA-20,NRT,14.6,nominal,N,Moquegua,Fuera de ANP,,,True,False
+2026-12-04,01:18,2026-12-04,618,-13.78664,-76.16989,VIIRS NOAA-20,NRT,1.6,nominal,N,Ica,Fuera de ANP,,,True,False
 2026-12-04,01:58,2026-12-04,658,-13.78705,-76.16944,VIIRS NOAA-21,NRT,2.07,nominal,N,Ica,Fuera de ANP,,,True,False
 2026-12-04,01:58,2026-12-04,658,-13.78545,-76.17124,VIIRS NOAA-21,NRT,1.08,nominal,N,Ica,Fuera de ANP,,,True,False
 2026-12-04,01:58,2026-12-04,658,-13.78587,-76.16748,VIIRS NOAA-21,NRT,1.08,nominal,N,Ica,Fuera de ANP,,,True,False
