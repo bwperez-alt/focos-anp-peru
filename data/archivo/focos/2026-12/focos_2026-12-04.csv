@@ -1,0 +1,9 @@
+fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confianza,daynight,departamento,zona,area,categoria,persistente,valido
+2026-12-04,00:20,2026-12-04,520,-17.48837,-71.36111,VIIRS NOAA-21,NRT,2.91,nominal,N,Moquegua,Fuera de ANP,,,True,False
+2026-12-04,00:20,2026-12-04,520,-17.49362,-71.36258,VIIRS NOAA-21,NRT,2.91,nominal,N,Moquegua,Fuera de ANP,,,True,False
+2026-12-04,00:20,2026-12-04,520,-17.49446,-71.35854,VIIRS NOAA-21,NRT,2.91,nominal,N,Moquegua,Fuera de ANP,,,True,False
+2026-12-04,00:20,2026-12-04,520,-17.49975,-71.35986,VIIRS NOAA-21,NRT,1.55,nominal,N,Moquegua,Fuera de ANP,,,False,True
+2026-12-04,01:58,2026-12-04,658,-13.78705,-76.16944,VIIRS NOAA-21,NRT,2.07,nominal,N,Ica,Fuera de ANP,,,True,False
+2026-12-04,01:58,2026-12-04,658,-13.78545,-76.17124,VIIRS NOAA-21,NRT,1.08,nominal,N,Ica,Fuera de ANP,,,True,False
+2026-12-04,01:58,2026-12-04,658,-13.78587,-76.16748,VIIRS NOAA-21,NRT,1.08,nominal,N,Ica,Fuera de ANP,,,True,False
+2026-12-04,01:58,2026-12-04,658,-9.45335,-74.97903,VIIRS NOAA-21,NRT,0.03,nominal,N,Huanuco,Zona de amortiguamiento,Reserva Comunal El Sira,Zona de amortiguamiento,False,True
