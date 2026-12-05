@@ -13,3 +13,18 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-04,01:58,2026-12-04,658,-13.78587,-76.16748,VIIRS NOAA-21,NRT,1.08,nominal,N,Ica,Fuera de ANP,,,True,False
 2026-12-04,01:58,2026-12-04,658,-9.45335,-74.97903,VIIRS NOAA-21,NRT,0.03,nominal,N,Huanuco,Zona de amortiguamiento,Reserva Comunal El Sira,Zona de amortiguamiento,False,True
 2026-12-04,12:51,2026-12-04,1751,-16.17904,-69.88013,VIIRS NOAA-21,NRT,8.04,nominal,D,Puno,Fuera de ANP,,,False,True
+2026-12-04,12:56,2026-12-04,1756,-7.76844,-79.3623,VIIRS NOAA-21,NRT,6.29,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-04,13:49,2026-12-04,1849,-16.49669,-71.34867,VIIRS NOAA-20,NRT,4.58,nominal,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-04,13:49,2026-12-04,1849,-16.41348,-71.70508,VIIRS NOAA-20,NRT,10.68,nominal,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-04,13:51,2026-12-04,1851,-11.11404,-77.57727,VIIRS NOAA-20,NRT,1.7,nominal,D,Lima,Fuera de ANP,,,False,True
+2026-12-04,13:51,2026-12-04,1851,-7.80353,-79.34384,VIIRS NOAA-20,NRT,2.41,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-04,13:51,2026-12-04,1851,-7.8002,-79.34435,VIIRS NOAA-20,NRT,2.41,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-04,13:51,2026-12-04,1851,-7.7723,-79.35994,VIIRS NOAA-20,NRT,10.89,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-04,13:51,2026-12-04,1851,-7.77283,-79.36344,VIIRS NOAA-20,NRT,10.89,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-04,13:51,2026-12-04,1851,-7.76898,-79.36044,VIIRS NOAA-20,NRT,10.89,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-04,13:51,2026-12-04,1851,-7.76951,-79.36395,VIIRS NOAA-20,NRT,10.89,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-04,13:51,2026-12-04,1851,-7.7646,-79.35394,VIIRS NOAA-20,NRT,2.13,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-04,13:51,2026-12-04,1851,-7.76565,-79.36095,VIIRS NOAA-20,NRT,12.62,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-04,13:51,2026-12-04,1851,-7.76618,-79.36444,VIIRS NOAA-20,NRT,12.62,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-04,14:36,2026-12-04,1936,-7.76904,-79.36348,VIIRS NOAA-21,NRT,7.57,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-04,14:36,2026-12-04,1936,-7.76815,-79.36401,VIIRS NOAA-21,NRT,6.53,nominal,D,La Libertad,Fuera de ANP,,,False,True
