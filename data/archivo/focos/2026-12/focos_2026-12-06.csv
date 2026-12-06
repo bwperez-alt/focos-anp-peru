@@ -1,0 +1,3 @@
+fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confianza,daynight,departamento,zona,area,categoria,persistente,valido
+2026-12-06,01:22,2026-12-06,622,-12.4136,-76.7223,VIIRS NOAA-21,NRT,0.74,nominal,N,Lima,Fuera de ANP,,,False,True
+2026-12-06,01:22,2026-12-06,622,-13.15694,-76.36311,VIIRS NOAA-21,NRT,1.53,nominal,N,Lima,Fuera de ANP,,,False,True
