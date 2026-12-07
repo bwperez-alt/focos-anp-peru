@@ -44,6 +44,7 @@ t,lat,lon,mag,prof_km,ref,anp_cercana,dist_anp_km,url,fuente
 2026-11-22 00:09,-7.862,-74.508,4.3,150,"57 km N of Pucallpa, Peru",Parque Nacional Sierra del Divisor,100,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucqn,USGS
 2026-11-16 11:23,-14.836,-75.423,4.8,39,"28 km SW of Changuillo, Peru",Reserva Nacional San Fernando,20,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tykk,USGS
 2026-11-16 11:16,-15.031,-76.026,5.4,10,"95 km WSW of Changuillo, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",39,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tykh,USGS
+2026-11-05 20:10,-8.009,-74.384,4.1,147,"45 km NNE of Pucallpa, Peru",Parque Nacional Sierra del Divisor,107,https://earthquake.usgs.gov/earthquakes/eventpage/us7000twdy,USGS
 2026-12-05 16:55,-8.013,-75.459,4.7,10,"88 km NW of Campo Verde, Peru",Parque Nacional Cordillera Azul,68,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04,USGS
 2026-12-05 04:12,-1.715,-78.172,4.5,151,"23 km W of Palora, Ecuador",Parque Nacional Ichigkat Muja-Cordillera del Cóndor,178,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwi,USGS
 2026-12-04 01:34,-16.759,-69.65,4.4,210,"7 km ESE of Mazo Cruz, Peru",Zona Reservada Reserva Paisajística Cerro Khapia,70,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufka,USGS
@@ -71,4 +72,3 @@ t,lat,lon,mag,prof_km,ref,anp_cercana,dist_anp_km,url,fuente
 2026-11-09 05:23,-4.92,-74.89,5.3,10,"93 km ENE of Lagunas, Peru",Reserva Nacional Pacaya-Samiria,60,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tx38,USGS
 2026-11-07 12:17,-1.919,-81.062,4.7,10,"34 km NNW of Salinas, Ecuador",Reserva Nacional Mar Tropical de Grau,180,https://earthquake.usgs.gov/earthquakes/eventpage/us7000twt8,USGS
 2026-11-07 00:36,-9.906,-75.854,4.3,113,"32 km ESE of Churubamba, Peru",Parque Nacional de Tingo María,61,https://earthquake.usgs.gov/earthquakes/eventpage/us7000twqe,USGS
-2026-11-05 20:10,-8.009,-74.384,4.1,147,"45 km NNE of Pucallpa, Peru",Parque Nacional Sierra del Divisor,107,https://earthquake.usgs.gov/earthquakes/eventpage/us7000twdy,USGS
