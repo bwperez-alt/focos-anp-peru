@@ -1,0 +1,8 @@
+fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confianza,daynight,departamento,zona,area,categoria,persistente,valido
+2026-12-07,01:03,2026-12-07,603,-13.92287,-75.24414,VIIRS NOAA-21,NRT,1.26,nominal,N,Huancavelica,Fuera de ANP,,,False,True
+2026-12-07,01:03,2026-12-07,603,-13.78727,-76.17053,VIIRS NOAA-21,NRT,3.73,nominal,N,Ica,Fuera de ANP,,,True,False
+2026-12-07,01:03,2026-12-07,603,-13.79025,-76.17606,VIIRS NOAA-21,NRT,1.24,nominal,N,Ica,Zona de amortiguamiento,Reserva Nacional de Paracas,Zona de amortiguamiento,False,True
+2026-12-07,01:03,2026-12-07,603,-16.25769,-71.68468,VIIRS NOAA-21,NRT,1.13,nominal,N,Arequipa,Fuera de ANP,,,True,False
+2026-12-07,01:58,2026-12-07,658,-4.51208,-81.23281,VIIRS NOAA-20,NRT,1.48,nominal,N,Piura,Fuera de ANP,,,False,True
+2026-12-07,02:03,2026-12-07,703,-13.7828,-76.17051,VIIRS NOAA-20,NRT,2.63,nominal,N,Ica,Fuera de ANP,,,True,False
+2026-12-07,02:03,2026-12-07,703,-13.78778,-76.17114,VIIRS NOAA-20,NRT,2.63,nominal,N,Ica,Fuera de ANP,,,True,False
