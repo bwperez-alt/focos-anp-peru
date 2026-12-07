@@ -46,6 +46,7 @@ t,lat,lon,mag,prof_km,ref,anp_cercana,dist_anp_km,url,fuente
 2026-11-16 11:16,-15.031,-76.026,5.4,10,"95 km WSW of Changuillo, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",39,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tykh,USGS
 2026-11-05 20:10,-8.009,-74.384,4.1,147,"45 km NNE of Pucallpa, Peru",Parque Nacional Sierra del Divisor,107,https://earthquake.usgs.gov/earthquakes/eventpage/us7000twdy,USGS
 2026-11-20 19:09,-10.889,-75.966,6.7,125,"7 km ENE of Carhuamayo, Peru",Reserva Nacional de Junín,22,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucfm,USGS
+2026-11-18 01:07,-15.144,-75.924,5.9,22,"85 km WNW of San Juan, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",47,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyy8,USGS
 2026-12-05 16:55,-8.013,-75.459,4.7,10,"88 km NW of Campo Verde, Peru",Parque Nacional Cordillera Azul,68,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04,USGS
 2026-12-05 04:12,-1.715,-78.172,4.5,151,"23 km W of Palora, Ecuador",Parque Nacional Ichigkat Muja-Cordillera del Cóndor,178,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwi,USGS
 2026-12-04 01:34,-16.759,-69.65,4.4,210,"7 km ESE of Mazo Cruz, Peru",Zona Reservada Reserva Paisajística Cerro Khapia,70,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufka,USGS
@@ -57,7 +58,7 @@ t,lat,lon,mag,prof_km,ref,anp_cercana,dist_anp_km,url,fuente
 2026-11-20 19:09,-10.892,-75.965,6.7,125,"7 km ENE of Carhuamayo, Peru",Reserva Nacional de Junín,22,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucfm,USGS
 2026-11-19 04:08,-15.384,-76.025,4.7,10,"92 km W of San Juan, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",76,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ubyt,USGS
 2026-11-19 00:49,-2.401,-79.791,4.8,74,"24 km SSE of Guayaquil, Ecuador",Santuario Nacional los Manglares de Tumbes,125,https://earthquake.usgs.gov/earthquakes/eventpage/us6000uby4,USGS
-2026-11-18 01:07,-15.144,-75.924,5.9,22,"85 km WNW of San Juan, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",47,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyy8,USGS
+2026-11-18 01:07,-15.122,-75.958,5.9,13,"89 km WNW of San Juan, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",46,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyy8,USGS
 2026-11-17 13:50,-16.609,-71.324,4.1,150,"12 km SE of Pocsi, Peru",Reserva Nacional de Salinas y Aguada Blanca,59,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyu4,USGS
 2026-11-16 14:44,-15.059,-76.095,4.5,10,"103 km WSW of Changuillo, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",45,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyme,USGS
 2026-11-16 14:26,-14.978,-75.868,4.7,10,"77 km WSW of Changuillo, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",29,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tym8,USGS
