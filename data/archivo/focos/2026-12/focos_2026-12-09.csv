@@ -1,0 +1,4 @@
+fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confianza,daynight,departamento,zona,area,categoria,persistente,valido
+2026-12-09,00:25,2026-12-09,525,-16.25766,-71.68569,VIIRS NOAA-21,NRT,0.77,nominal,N,Arequipa,Fuera de ANP,,,True,False
+2026-12-09,01:22,2026-12-09,622,-11.37555,-75.77959,VIIRS NOAA-20,NRT,1.1,nominal,N,Junin,Fuera de ANP,,,False,True
+2026-12-09,01:24,2026-12-09,624,-15.18622,-73.79153,VIIRS NOAA-20,NRT,0.79,nominal,N,Ayacucho,Fuera de ANP,,,False,True
