@@ -138,7 +138,7 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-11-18,12:53,2026-11-18,1753,-8.19831,-75.28642,VIIRS NOAA-21,NRT,2.44,nominal,D,Ucayali,Fuera de ANP,,,False,True
 2026-11-18,12:53,2026-11-18,1753,-8.15194,-75.0186,VIIRS NOAA-21,NRT,18.74,nominal,D,Ucayali,Fuera de ANP,,,False,True
 2026-11-18,12:53,2026-11-18,1753,-8.14672,-75.01929,VIIRS NOAA-21,NRT,18.74,nominal,D,Ucayali,Fuera de ANP,,,False,True
-2026-11-18,12:53,2026-11-18,1753,-8.12416,-75.00928,VIIRS NOAA-21,NRT,7.3,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-11-18,12:53,2026-11-18,1753,-8.12416,-75.00928,VIIRS NOAA-21,NRT,7.3,nominal,D,Ucayali,Fuera de ANP,,,True,False
 2026-11-18,12:53,2026-11-18,1753,-13.76709,-73.6543,VIIRS NOAA-21,NRT,3.57,nominal,D,Apurimac,Fuera de ANP,,,False,True
 2026-11-18,12:53,2026-11-18,1753,-13.78835,-76.16809,VIIRS NOAA-21,NRT,8.89,nominal,D,Ica,Fuera de ANP,,,True,False
 2026-11-18,12:53,2026-11-18,1753,-12.64081,-74.55576,VIIRS NOAA-21,NRT,10.09,nominal,D,Huancavelica,Fuera de ANP,,,False,True
