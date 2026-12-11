@@ -32,7 +32,7 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-09,13:00,2026-12-09,1800,-12.38753,-74.67121,VIIRS NOAA-21,NRT,6.0,nominal,D,Huancavelica,Fuera de ANP,,,False,True
 2026-12-09,13:00,2026-12-09,1800,-12.29427,-73.99753,VIIRS NOAA-21,NRT,9.5,nominal,D,Ayacucho,Fuera de ANP,,,False,True
 2026-12-09,13:00,2026-12-09,1800,-12.37415,-75.4361,VIIRS NOAA-21,NRT,6.4,nominal,D,Junin,Fuera de ANP,,,False,True
-2026-12-09,13:02,2026-12-09,1802,-8.12523,-75.00523,VIIRS NOAA-21,NRT,6.96,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-09,13:02,2026-12-09,1802,-8.12523,-75.00523,VIIRS NOAA-21,NRT,6.96,nominal,D,Ucayali,Fuera de ANP,,,True,False
 2026-12-09,13:02,2026-12-09,1802,-8.07936,-74.96922,VIIRS NOAA-21,NRT,11.71,nominal,D,Ucayali,Fuera de ANP,,,False,True
 2026-12-09,13:02,2026-12-09,1802,-7.86675,-75.26891,VIIRS NOAA-21,NRT,31.86,nominal,D,Loreto,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
 2026-12-09,13:02,2026-12-09,1802,-7.77681,-75.01358,VIIRS NOAA-21,NRT,12.45,nominal,D,Loreto,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True

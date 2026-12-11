@@ -327,7 +327,7 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-11-21,13:38,2026-11-21,1838,-8.14229,-75.08604,VIIRS NOAA-21,NRT,14.79,nominal,D,Ucayali,Fuera de ANP,,,False,True
 2026-11-21,13:38,2026-11-21,1838,-8.1429,-75.08986,VIIRS NOAA-21,NRT,14.79,nominal,D,Ucayali,Fuera de ANP,,,False,True
 2026-11-21,13:38,2026-11-21,1838,-8.1923,-75.40223,VIIRS NOAA-21,NRT,2.04,nominal,D,Ucayali,Fuera de ANP,,,False,True
-2026-11-21,13:38,2026-11-21,1838,-8.12608,-75.00624,VIIRS NOAA-21,NRT,12.1,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-11-21,13:38,2026-11-21,1838,-8.12608,-75.00624,VIIRS NOAA-21,NRT,12.1,nominal,D,Ucayali,Fuera de ANP,,,True,False
 2026-11-21,13:38,2026-11-21,1838,-8.13884,-75.0866,VIIRS NOAA-21,NRT,19.74,nominal,D,Ucayali,Fuera de ANP,,,False,True
 2026-11-21,13:38,2026-11-21,1838,-8.14265,-75.13283,VIIRS NOAA-21,NRT,5.92,nominal,D,Ucayali,Fuera de ANP,,,False,True
 2026-11-21,13:38,2026-11-21,1838,-8.11548,-74.98431,VIIRS NOAA-21,NRT,6.92,nominal,D,Ucayali,Fuera de ANP,,,False,True

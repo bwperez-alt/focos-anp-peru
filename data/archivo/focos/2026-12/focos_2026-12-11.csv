@@ -1,0 +1,30 @@
+fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confianza,daynight,departamento,zona,area,categoria,persistente,valido
+2026-12-11,00:44,2026-12-11,544,-9.87277,-73.71294,VIIRS NOAA-20,NRT,0.65,nominal,N,Ucayali,Fuera de ANP,,,False,True
+2026-12-11,00:44,2026-12-11,544,-9.87339,-73.70954,VIIRS NOAA-20,NRT,0.84,nominal,N,Ucayali,Fuera de ANP,,,False,True
+2026-12-11,00:46,2026-12-11,546,-15.26326,-72.90793,VIIRS NOAA-20,NRT,3.79,nominal,N,Arequipa,Dentro de ANP,Reserva Paisajistica Subcuenca del Cotahuasi,Reserva Paisajistica,False,True
+2026-12-11,00:46,2026-12-11,546,-15.52751,-72.86372,VIIRS NOAA-20,NRT,4.6,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-11,00:46,2026-12-11,546,-15.52622,-72.87043,VIIRS NOAA-20,NRT,2.25,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-11,00:46,2026-12-11,546,-15.53164,-72.84225,VIIRS NOAA-20,NRT,1.6,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-11,00:46,2026-12-11,546,-15.53097,-72.87012,VIIRS NOAA-20,NRT,40.64,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-11,00:46,2026-12-11,546,-15.53218,-72.86383,VIIRS NOAA-20,NRT,49.46,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-11,00:46,2026-12-11,546,-15.53664,-72.86499,VIIRS NOAA-20,NRT,49.46,alta,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-11,00:46,2026-12-11,546,-16.25496,-71.68655,VIIRS NOAA-20,NRT,1.55,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-11,00:46,2026-12-11,546,-16.60398,-71.35535,VIIRS NOAA-20,NRT,0.79,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-11,01:29,2026-12-11,629,-7.10155,-76.70779,VIIRS NOAA-21,NRT,1.1,nominal,N,San Martin,Fuera de ANP,,,False,True
+2026-12-11,01:29,2026-12-11,629,-8.12653,-75.0074,VIIRS NOAA-21,NRT,1.77,nominal,N,Ucayali,Fuera de ANP,,,True,False
+2026-12-11,01:29,2026-12-11,629,-9.87593,-73.7105,VIIRS NOAA-21,NRT,1.88,nominal,N,Ucayali,Fuera de ANP,,,False,True
+2026-12-11,01:29,2026-12-11,629,-11.30534,-75.63263,VIIRS NOAA-21,NRT,1.47,nominal,N,Junin,Fuera de ANP,,,False,True
+2026-12-11,01:29,2026-12-11,629,-13.78532,-76.16975,VIIRS NOAA-21,NRT,4.47,nominal,N,Ica,Fuera de ANP,,,True,False
+2026-12-11,01:29,2026-12-11,629,-15.26407,-72.90347,VIIRS NOAA-21,NRT,5.2,nominal,N,Arequipa,Dentro de ANP,Reserva Paisajistica Subcuenca del Cotahuasi,Reserva Paisajistica,False,True
+2026-12-11,01:29,2026-12-11,629,-15.26809,-72.90527,VIIRS NOAA-21,NRT,2.5,nominal,N,Arequipa,Dentro de ANP,Reserva Paisajistica Subcuenca del Cotahuasi,Reserva Paisajistica,False,True
+2026-12-11,01:31,2026-12-11,631,-15.53016,-72.84025,VIIRS NOAA-21,NRT,2.61,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-11,01:31,2026-12-11,631,-15.53061,-72.83678,VIIRS NOAA-21,NRT,1.62,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-11,01:31,2026-12-11,631,-15.53096,-72.86671,VIIRS NOAA-21,NRT,35.38,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-11,01:31,2026-12-11,631,-15.5314,-72.86334,VIIRS NOAA-21,NRT,35.38,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-11,01:31,2026-12-11,631,-15.53185,-72.85992,VIIRS NOAA-21,NRT,12.15,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-11,01:31,2026-12-11,631,-15.53558,-72.86392,VIIRS NOAA-21,NRT,35.38,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-11,01:31,2026-12-11,631,-15.53601,-72.8607,VIIRS NOAA-21,NRT,12.15,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-11,01:31,2026-12-11,631,-15.53516,-72.86713,VIIRS NOAA-21,NRT,35.38,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-11,01:31,2026-12-11,631,-15.53977,-72.86444,VIIRS NOAA-21,NRT,18.16,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-11,01:31,2026-12-11,631,-15.5402,-72.86124,VIIRS NOAA-21,NRT,5.33,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-11,01:31,2026-12-11,631,-15.54062,-72.85802,VIIRS NOAA-21,NRT,5.33,nominal,N,Arequipa,Fuera de ANP,,,False,True
