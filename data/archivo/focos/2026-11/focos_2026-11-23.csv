@@ -159,11 +159,11 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-11-23,13:00,2026-11-23,1800,-9.95423,-76.55932,VIIRS NOAA-21,NRT,14.77,alta,D,Huanuco,Fuera de ANP,,,False,True
 2026-11-23,13:00,2026-11-23,1800,-9.95464,-76.56255,VIIRS NOAA-21,NRT,14.77,alta,D,Huanuco,Fuera de ANP,,,False,True
 2026-11-23,13:00,2026-11-23,1800,-9.93963,-76.44577,VIIRS NOAA-21,NRT,29.66,nominal,D,Huanuco,Fuera de ANP,,,False,True
-2026-11-23,13:00,2026-11-23,1800,-9.50269,-73.55663,VIIRS NOAA-21,NRT,5.79,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-11-23,13:00,2026-11-23,1800,-9.50269,-73.55663,VIIRS NOAA-21,NRT,5.79,nominal,D,Ucayali,Fuera de ANP,,,True,False
 2026-11-23,13:00,2026-11-23,1800,-9.49838,-73.55722,VIIRS NOAA-21,NRT,7.31,baja,D,Ucayali,Fuera de ANP,,,False,False
-2026-11-23,13:00,2026-11-23,1800,-9.49893,-73.5614,VIIRS NOAA-21,NRT,7.31,baja,D,Ucayali,Fuera de ANP,,,False,False
-2026-11-23,13:00,2026-11-23,1800,-9.5004,-73.55694,VIIRS NOAA-21,NRT,10.95,nominal,D,Ucayali,Fuera de ANP,,,False,True
-2026-11-23,13:00,2026-11-23,1800,-9.49667,-73.56169,VIIRS NOAA-21,NRT,9.55,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-11-23,13:00,2026-11-23,1800,-9.49893,-73.5614,VIIRS NOAA-21,NRT,7.31,baja,D,Ucayali,Fuera de ANP,,,True,False
+2026-11-23,13:00,2026-11-23,1800,-9.5004,-73.55694,VIIRS NOAA-21,NRT,10.95,nominal,D,Ucayali,Fuera de ANP,,,True,False
+2026-11-23,13:00,2026-11-23,1800,-9.49667,-73.56169,VIIRS NOAA-21,NRT,9.55,nominal,D,Ucayali,Fuera de ANP,,,True,False
 2026-11-23,13:00,2026-11-23,1800,-9.49061,-73.54987,VIIRS NOAA-21,NRT,7.07,baja,D,Ucayali,Fuera de ANP,,,False,False
 2026-11-23,13:00,2026-11-23,1800,-9.48513,-73.54215,VIIRS NOAA-21,NRT,11.93,nominal,D,Ucayali,Fuera de ANP,,,False,True
 2026-11-23,13:00,2026-11-23,1800,-9.56821,-74.20499,VIIRS NOAA-21,NRT,4.43,nominal,D,Ucayali,Fuera de ANP,,,False,True
@@ -402,7 +402,7 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-11-23,13:57,2026-11-23,1857,-10.03199,-76.65045,VIIRS NOAA-20,NRT,30.93,baja,D,Huanuco,Fuera de ANP,,,False,False
 2026-11-23,13:57,2026-11-23,1857,-10.0284,-76.65105,VIIRS NOAA-20,NRT,4.74,nominal,D,Huanuco,Fuera de ANP,,,False,True
 2026-11-23,13:57,2026-11-23,1857,-9.49995,-73.55566,VIIRS NOAA-20,NRT,5.95,nominal,D,Ucayali,Fuera de ANP,,,False,True
-2026-11-23,13:57,2026-11-23,1857,-9.5007,-73.55991,VIIRS NOAA-20,NRT,5.95,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-11-23,13:57,2026-11-23,1857,-9.5007,-73.55991,VIIRS NOAA-20,NRT,5.95,nominal,D,Ucayali,Fuera de ANP,,,True,False
 2026-11-23,13:57,2026-11-23,1857,-9.49404,-73.54776,VIIRS NOAA-20,NRT,6.81,nominal,D,Ucayali,Fuera de ANP,,,True,False
 2026-11-23,13:57,2026-11-23,1857,-9.48812,-73.53984,VIIRS NOAA-20,NRT,7.57,nominal,D,Ucayali,Fuera de ANP,,,False,True
 2026-11-23,13:57,2026-11-23,1857,-9.48372,-73.5406,VIIRS NOAA-20,NRT,5.96,baja,D,Ucayali,Fuera de ANP,,,False,False

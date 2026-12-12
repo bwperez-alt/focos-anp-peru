@@ -76,7 +76,7 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-09,13:57,2026-12-09,1857,-8.05823,-74.24034,VIIRS NOAA-20,NRT,9.49,nominal,D,Ucayali,Fuera de ANP,,,False,True
 2026-12-09,13:57,2026-12-09,1857,-8.08177,-74.97109,VIIRS NOAA-20,NRT,9.37,nominal,D,Ucayali,Fuera de ANP,,,False,True
 2026-12-09,13:57,2026-12-09,1857,-8.04123,-75.05283,VIIRS NOAA-20,NRT,5.1,nominal,D,Ucayali,Fuera de ANP,,,False,True
-2026-12-09,13:57,2026-12-09,1857,-8.04182,-75.05647,VIIRS NOAA-20,NRT,5.1,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-09,13:57,2026-12-09,1857,-8.04182,-75.05647,VIIRS NOAA-20,NRT,5.1,nominal,D,Ucayali,Fuera de ANP,,,True,False
 2026-12-09,13:57,2026-12-09,1857,-8.61192,-78.73093,VIIRS NOAA-20,NRT,2.26,nominal,D,La Libertad,Fuera de ANP,,,False,True
 2026-12-09,13:57,2026-12-09,1857,-7.68501,-74.9398,VIIRS NOAA-20,NRT,6.78,nominal,D,Loreto,Fuera de ANP,,,False,True
 2026-12-09,13:57,2026-12-09,1857,-7.68088,-74.94046,VIIRS NOAA-20,NRT,6.78,nominal,D,Loreto,Fuera de ANP,,,False,True

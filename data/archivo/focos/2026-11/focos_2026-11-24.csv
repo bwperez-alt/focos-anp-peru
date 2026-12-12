@@ -223,10 +223,10 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-11-24,13:40,2026-11-24,1840,-9.51926,-73.29204,VIIRS NOAA-20,NRT,4.78,nominal,D,Ucayali,Fuera de ANP,,,False,True
 2026-11-24,13:40,2026-11-24,1840,-9.95768,-76.49183,VIIRS NOAA-20,NRT,5.19,nominal,D,Huanuco,Fuera de ANP,,,False,True
 2026-11-24,13:40,2026-11-24,1840,-9.50466,-73.55701,VIIRS NOAA-20,NRT,6.54,baja,D,Ucayali,Fuera de ANP,,,False,False
-2026-11-24,13:40,2026-11-24,1840,-9.50127,-73.55754,VIIRS NOAA-20,NRT,6.54,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-11-24,13:40,2026-11-24,1840,-9.50127,-73.55754,VIIRS NOAA-20,NRT,6.54,nominal,D,Ucayali,Fuera de ANP,,,True,False
 2026-11-24,13:40,2026-11-24,1840,-9.50184,-73.56122,VIIRS NOAA-20,NRT,5.22,baja,D,Ucayali,Fuera de ANP,,,False,False
 2026-11-24,13:40,2026-11-24,1840,-9.49787,-73.55807,VIIRS NOAA-20,NRT,7.26,nominal,D,Ucayali,Fuera de ANP,,,False,True
-2026-11-24,13:40,2026-11-24,1840,-9.49844,-73.56176,VIIRS NOAA-20,NRT,6.45,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-11-24,13:40,2026-11-24,1840,-9.49844,-73.56176,VIIRS NOAA-20,NRT,6.45,nominal,D,Ucayali,Fuera de ANP,,,True,False
 2026-11-24,13:40,2026-11-24,1840,-9.49275,-73.54757,VIIRS NOAA-20,NRT,8.62,nominal,D,Ucayali,Fuera de ANP,,,True,False
 2026-11-24,13:40,2026-11-24,1840,-9.48936,-73.54809,VIIRS NOAA-20,NRT,5.02,baja,D,Ucayali,Fuera de ANP,,,False,False
 2026-11-24,13:40,2026-11-24,1840,-9.48539,-73.54496,VIIRS NOAA-20,NRT,5.82,baja,D,Ucayali,Fuera de ANP,,,False,False
@@ -416,7 +416,7 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-11-24,13:40,2026-11-24,1840,-8.08161,-75.24697,VIIRS NOAA-20,NRT,4.08,nominal,D,Loreto,Fuera de ANP,,,False,True
 2026-11-24,13:40,2026-11-24,1840,-8.07829,-75.24747,VIIRS NOAA-20,NRT,4.08,nominal,D,Loreto,Fuera de ANP,,,False,True
 2026-11-24,13:40,2026-11-24,1840,-8.07445,-75.24451,VIIRS NOAA-20,NRT,4.91,nominal,D,Loreto,Fuera de ANP,,,False,True
-2026-11-24,13:40,2026-11-24,1840,-8.04237,-75.0569,VIIRS NOAA-20,NRT,2.85,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-11-24,13:40,2026-11-24,1840,-8.04237,-75.0569,VIIRS NOAA-20,NRT,2.85,nominal,D,Ucayali,Fuera de ANP,,,True,False
 2026-11-24,13:40,2026-11-24,1840,-8.04641,-75.12766,VIIRS NOAA-20,NRT,4.73,nominal,D,Ucayali,Fuera de ANP,,,False,True
 2026-11-24,13:40,2026-11-24,1840,-8.04695,-75.13114,VIIRS NOAA-20,NRT,7.64,nominal,D,Ucayali,Fuera de ANP,,,False,True
 2026-11-24,13:40,2026-11-24,1840,-8.06491,-75.35982,VIIRS NOAA-20,NRT,2.53,nominal,D,Loreto,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
