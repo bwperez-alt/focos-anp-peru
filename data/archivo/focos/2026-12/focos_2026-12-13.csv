@@ -15,7 +15,7 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-13,00:52,2026-12-13,552,-15.52361,-72.86666,VIIRS NOAA-21,NRT,0.98,nominal,N,Arequipa,Fuera de ANP,,,False,True
 2026-12-13,00:52,2026-12-13,552,-16.25859,-71.68343,VIIRS NOAA-21,NRT,1.56,nominal,N,Arequipa,Fuera de ANP,,,False,True
 2026-12-13,01:46,2026-12-13,646,-7.80647,-74.68199,VIIRS NOAA-20,NRT,0.91,nominal,N,Loreto,Zona de amortiguamiento,Parque Nacional Sierra del Divisor,Zona de amortiguamiento,False,True
-2026-12-13,01:46,2026-12-13,646,-8.08378,-74.97166,VIIRS NOAA-20,NRT,0.49,nominal,N,Ucayali,Fuera de ANP,,,False,True
+2026-12-13,01:46,2026-12-13,646,-8.08378,-74.97166,VIIRS NOAA-20,NRT,0.49,nominal,N,Ucayali,Fuera de ANP,,,True,False
 2026-12-13,01:46,2026-12-13,646,-8.0843,-74.96814,VIIRS NOAA-20,NRT,1.26,nominal,N,Ucayali,Fuera de ANP,,,False,True
 2026-12-13,01:46,2026-12-13,646,-8.08771,-75.21454,VIIRS NOAA-20,NRT,1.9,nominal,N,Loreto,Fuera de ANP,,,False,True
 2026-12-13,01:46,2026-12-13,646,-8.12502,-75.01023,VIIRS NOAA-20,NRT,1.71,nominal,N,Ucayali,Fuera de ANP,,,True,False
