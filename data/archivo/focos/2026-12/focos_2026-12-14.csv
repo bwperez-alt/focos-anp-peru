@@ -1,0 +1,5 @@
+fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confianza,daynight,departamento,zona,area,categoria,persistente,valido
+2026-12-14,01:29,2026-12-14,629,-7.12659,-75.17694,VIIRS NOAA-20,NRT,0.89,nominal,N,Loreto,Fuera de ANP,,,False,True
+2026-12-14,01:29,2026-12-14,629,-8.12789,-75.00921,VIIRS NOAA-20,NRT,1.89,nominal,N,Ucayali,Fuera de ANP,,,True,False
+2026-12-14,01:29,2026-12-14,629,-8.12735,-75.01268,VIIRS NOAA-20,NRT,1.21,nominal,N,Ucayali,Fuera de ANP,,,False,True
+2026-12-14,01:29,2026-12-14,629,-7.69634,-77.97865,VIIRS NOAA-20,NRT,0.78,nominal,N,La Libertad,Fuera de ANP,,,False,True
