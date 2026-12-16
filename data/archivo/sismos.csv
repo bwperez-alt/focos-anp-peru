@@ -68,6 +68,7 @@ t,lat,lon,mag,prof_km,ref,anp_cercana,dist_anp_km,url,fuente
 2026-11-13 05:32,-9.119,-74.34,4.5,138,"45 km ESE of Tournavista, Peru",Reserva Comunal El Sira,64,https://earthquake.usgs.gov/earthquakes/eventpage/us7000txz8,USGS
 2026-12-07 19:01,-18.191,-71.078,4.4,55,"65 km WSW of Las Yaras, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Coles",62,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugwf,USGS
 2026-11-15 13:52,-17.515,-69.791,4.1,164,"24 km E of Estique, Peru",Zona Reservada Reserva Paisajística Cerro Khapia,146,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyfr,USGS
+2026-11-19 04:08,-15.384,-76.025,4.7,10,"92 km W of San Juan, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",76,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ubyt,USGS
 2026-12-15 21:43,-8.417,-80.234,4.5,35,"120 km WSW of Santiago de Cao, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Islas Macabí",105,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gr,USGS
 2026-12-10 08:16,-3.368,-77.591,4.9,10,"110 km E of Gualaquiza, Ecuador",Zona Reservada Santiago Comaina,39,https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhgr,USGS
 2026-12-07 19:01,-18.211,-71.013,4.4,62,"61 km SW of Las Yaras, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Coles",68,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugwf,USGS
@@ -80,7 +81,7 @@ t,lat,lon,mag,prof_km,ref,anp_cercana,dist_anp_km,url,fuente
 2026-11-22 00:09,-7.881,-74.498,4.2,146,"55 km N of Pucallpa, Peru",Parque Nacional Sierra del Divisor,101,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucqn,USGS
 2026-11-21 00:12,-10.906,-76.013,4.9,107,"2 km ENE of Carhuamayo, Peru",Reserva Nacional de Junín,17,https://earthquake.usgs.gov/earthquakes/eventpage/us6000uchd,USGS
 2026-11-20 19:09,-10.837,-75.942,6.7,125,"13 km NE of Carhuamayo, Peru",Reserva Nacional de Junín,28,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucfm,USGS
-2026-11-19 04:08,-15.384,-76.025,4.7,10,"92 km W of San Juan, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",76,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ubyt,USGS
+2026-11-19 04:08,-15.385,-76.015,4.6,10,"91 km W of San Juan, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",76,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ubyt,USGS
 2026-11-19 00:49,-2.401,-79.791,4.8,74,"24 km SSE of Guayaquil, Ecuador",Santuario Nacional los Manglares de Tumbes,125,https://earthquake.usgs.gov/earthquakes/eventpage/us6000uby4,USGS
 2026-11-18 01:07,-15.122,-75.958,5.9,13,"89 km WNW of San Juan, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",46,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyy8,USGS
 2026-11-17 13:50,-16.594,-71.266,4.1,145,"9 km WNW of Puquina, Peru",Reserva Nacional de Salinas y Aguada Blanca,57,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyu4,USGS
