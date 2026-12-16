@@ -37,7 +37,7 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-11-17,01:35,2026-11-17,635,-11.08646,-74.39766,VIIRS NOAA-20,NRT,1.03,nominal,N,Junin,Fuera de ANP,,,False,True
 2026-11-17,01:35,2026-11-17,635,-11.65067,-74.06482,VIIRS NOAA-20,NRT,1.11,nominal,N,Junin,Fuera de ANP,,,False,True
 2026-11-17,01:35,2026-11-17,635,-11.83328,-73.99608,VIIRS NOAA-20,NRT,1.31,nominal,N,Junin,Fuera de ANP,,,False,True
-2026-11-17,02:16,2026-11-17,716,-4.58088,-81.28545,VIIRS NOAA-21,NRT,2.75,nominal,N,Piura,Fuera de ANP,,,False,True
+2026-11-17,02:16,2026-11-17,716,-4.58088,-81.28545,VIIRS NOAA-21,NRT,2.75,nominal,N,Piura,Fuera de ANP,,,True,False
 2026-11-17,12:28,2026-11-17,1728,-16.34127,-69.37904,VIIRS NOAA-20,NRT,13.16,nominal,D,Puno,Fuera de ANP,,,False,True
 2026-11-17,12:28,2026-11-17,1728,-15.90807,-69.90075,VIIRS NOAA-20,NRT,8.11,nominal,D,Puno,Fuera de ANP,,,False,True
 2026-11-17,12:28,2026-11-17,1728,-15.90814,-69.89992,VIIRS NOAA-20,NRT,11.59,nominal,D,Puno,Fuera de ANP,,,False,True
@@ -384,7 +384,7 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-11-17,14:12,2026-11-17,1912,-4.03119,-73.4101,VIIRS NOAA-20,NRT,3.93,nominal,D,Loreto,Zona de amortiguamiento,Reserva Nacional Allpahuayo Mishana,Zona de amortiguamiento,False,True
 2026-11-17,14:12,2026-11-17,1912,-4.35445,-75.34841,VIIRS NOAA-20,NRT,3.04,nominal,D,Loreto,Fuera de ANP,,,False,True
 2026-11-17,14:12,2026-11-17,1912,-4.62389,-77.75265,VIIRS NOAA-20,NRT,5.22,nominal,D,Amazonas,Fuera de ANP,,,False,True
-2026-11-17,14:12,2026-11-17,1912,-4.58085,-81.28409,VIIRS NOAA-20,NRT,4.07,nominal,D,Piura,Fuera de ANP,,,False,True
+2026-11-17,14:12,2026-11-17,1912,-4.58085,-81.28409,VIIRS NOAA-20,NRT,4.07,nominal,D,Piura,Fuera de ANP,,,True,False
 2026-11-17,14:12,2026-11-17,1912,-7.31774,-76.89465,VIIRS NOAA-20,NRT,7.73,nominal,D,San Martin,Fuera de ANP,,,False,True
 2026-11-17,14:12,2026-11-17,1912,-7.02375,-76.0881,VIIRS NOAA-20,NRT,8.15,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
 2026-11-17,14:12,2026-11-17,1912,-6.82628,-75.21362,VIIRS NOAA-20,NRT,2.12,nominal,D,Loreto,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True

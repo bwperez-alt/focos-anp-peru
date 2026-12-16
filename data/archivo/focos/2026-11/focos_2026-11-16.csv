@@ -506,7 +506,7 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-11-16,13:34,2026-11-16,1834,-4.21706,-76.75624,VIIRS NOAA-21,NRT,3.38,nominal,D,Loreto,Fuera de ANP,,,False,True
 2026-11-16,13:34,2026-11-16,1834,-3.47161,-72.62202,VIIRS NOAA-21,NRT,14.57,baja,D,Loreto,Fuera de ANP,,,False,False
 2026-11-16,13:34,2026-11-16,1834,-3.51361,-73.46387,VIIRS NOAA-21,NRT,2.15,nominal,D,Loreto,Fuera de ANP,,,False,True
-2026-11-16,13:34,2026-11-16,1834,-4.58079,-81.28582,VIIRS NOAA-21,NRT,3.57,nominal,D,Piura,Fuera de ANP,,,False,True
+2026-11-16,13:34,2026-11-16,1834,-4.58079,-81.28582,VIIRS NOAA-21,NRT,3.57,nominal,D,Piura,Fuera de ANP,,,True,False
 2026-11-16,13:34,2026-11-16,1834,-3.23038,-73.16147,VIIRS NOAA-21,NRT,3.09,nominal,D,Loreto,Fuera de ANP,,,False,True
 2026-11-16,13:34,2026-11-16,1834,-2.83225,-76.19057,VIIRS NOAA-21,NRT,6.11,nominal,D,Loreto,Fuera de ANP,,,False,True
 2026-11-16,13:34,2026-11-16,1834,-2.80251,-76.48595,VIIRS NOAA-21,NRT,6.16,nominal,D,Loreto,Fuera de ANP,,,False,True

@@ -175,7 +175,7 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-14,14:04,2026-12-14,1904,-6.46041,-76.69657,VIIRS NOAA-20,NRT,7.24,nominal,D,San Martin,Fuera de ANP,,,False,True
 2026-12-14,14:04,2026-12-14,1904,-6.26434,-76.16635,VIIRS NOAA-20,NRT,3.71,nominal,D,San Martin,Fuera de ANP,,,False,True
 2026-12-14,14:04,2026-12-14,1904,-6.85155,-79.8643,VIIRS NOAA-20,NRT,1.74,nominal,D,Lambayeque,Fuera de ANP,,,False,True
-2026-12-14,14:06,2026-12-14,1906,-4.58177,-81.28531,VIIRS NOAA-20,NRT,2.79,nominal,D,Piura,Fuera de ANP,,,False,True
+2026-12-14,14:06,2026-12-14,1906,-4.58177,-81.28531,VIIRS NOAA-20,NRT,2.79,nominal,D,Piura,Fuera de ANP,,,True,False
 2026-12-14,14:06,2026-12-14,1906,-6.15998,-76.34957,VIIRS NOAA-20,NRT,6.14,nominal,D,San Martin,Fuera de ANP,,,False,True
 2026-12-14,14:06,2026-12-14,1906,-6.64666,-79.82951,VIIRS NOAA-20,NRT,22.35,nominal,D,Lambayeque,Fuera de ANP,,,False,True
 2026-12-14,14:06,2026-12-14,1906,-5.93724,-76.23428,VIIRS NOAA-20,NRT,3.53,nominal,D,Loreto,Fuera de ANP,,,False,True
