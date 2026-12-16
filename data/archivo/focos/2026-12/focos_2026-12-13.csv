@@ -20,7 +20,7 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-13,01:46,2026-12-13,646,-8.08771,-75.21454,VIIRS NOAA-20,NRT,1.9,nominal,N,Loreto,Fuera de ANP,,,False,True
 2026-12-13,01:46,2026-12-13,646,-8.12502,-75.01023,VIIRS NOAA-20,NRT,1.71,nominal,N,Ucayali,Fuera de ANP,,,True,False
 2026-12-13,01:46,2026-12-13,646,-8.12551,-75.00674,VIIRS NOAA-20,NRT,1.71,nominal,N,Ucayali,Fuera de ANP,,,True,False
-2026-12-13,01:46,2026-12-13,646,-8.12901,-75.01082,VIIRS NOAA-20,NRT,2.23,nominal,N,Ucayali,Fuera de ANP,,,False,True
+2026-12-13,01:46,2026-12-13,646,-8.12901,-75.01082,VIIRS NOAA-20,NRT,2.23,nominal,N,Ucayali,Fuera de ANP,,,True,False
 2026-12-13,01:48,2026-12-13,648,-13.57077,-74.46253,VIIRS NOAA-20,NRT,4.05,nominal,N,Ayacucho,Fuera de ANP,,,False,True
 2026-12-13,01:48,2026-12-13,648,-13.57498,-74.46518,VIIRS NOAA-20,NRT,4.05,nominal,N,Ayacucho,Fuera de ANP,,,False,True
 2026-12-13,01:48,2026-12-13,648,-13.57453,-74.46852,VIIRS NOAA-20,NRT,1.64,nominal,N,Ayacucho,Fuera de ANP,,,False,True
