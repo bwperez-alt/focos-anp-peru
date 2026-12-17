@@ -1,0 +1,17 @@
+fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confianza,daynight,departamento,zona,area,categoria,persistente,valido
+2026-12-17,00:33,2026-12-17,533,-16.38659,-71.64429,VIIRS NOAA-20,NRT,1.21,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-17,01:14,2026-12-17,614,-6.59693,-75.24028,VIIRS NOAA-21,NRT,0.57,nominal,N,Loreto,Fuera de ANP,,,False,True
+2026-12-17,01:14,2026-12-17,614,-6.59733,-75.24011,VIIRS NOAA-21,NRT,0.57,nominal,N,Loreto,Fuera de ANP,,,False,True
+2026-12-17,01:14,2026-12-17,614,-6.74885,-76.11161,VIIRS NOAA-21,NRT,0.55,nominal,N,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-17,01:14,2026-12-17,614,-8.03752,-75.24035,VIIRS NOAA-21,NRT,0.63,nominal,N,Loreto,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-17,01:14,2026-12-17,614,-8.12999,-75.00748,VIIRS NOAA-21,NRT,1.14,nominal,N,Ucayali,Fuera de ANP,,,False,True
+2026-12-17,01:14,2026-12-17,614,-8.46435,-75.13119,VIIRS NOAA-21,NRT,1.14,nominal,N,Ucayali,Fuera de ANP,,,False,True
+2026-12-17,01:14,2026-12-17,614,-8.46646,-75.13134,VIIRS NOAA-21,NRT,0.67,nominal,N,Ucayali,Fuera de ANP,,,False,True
+2026-12-17,01:14,2026-12-17,614,-9.77889,-73.78032,VIIRS NOAA-21,NRT,3.37,nominal,N,Ucayali,Fuera de ANP,,,False,True
+2026-12-17,01:14,2026-12-17,614,-9.77943,-73.77682,VIIRS NOAA-21,NRT,3.37,nominal,N,Ucayali,Fuera de ANP,,,False,True
+2026-12-17,01:16,2026-12-17,616,-11.3749,-75.77858,VIIRS NOAA-21,NRT,1.05,nominal,N,Junin,Fuera de ANP,,,True,False
+2026-12-17,01:16,2026-12-17,616,-12.38858,-74.61933,VIIRS NOAA-21,NRT,0.94,nominal,N,Huancavelica,Fuera de ANP,,,False,True
+2026-12-17,01:16,2026-12-17,616,-13.92392,-75.26002,VIIRS NOAA-21,NRT,0.61,nominal,N,Huancavelica,Fuera de ANP,,,False,True
+2026-12-17,01:16,2026-12-17,616,-15.57643,-70.11424,VIIRS NOAA-21,NRT,0.66,nominal,N,Puno,Fuera de ANP,,,False,True
+2026-12-17,01:16,2026-12-17,616,-16.40185,-71.65495,VIIRS NOAA-21,NRT,0.76,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-17,01:16,2026-12-17,616,-17.06366,-70.82224,VIIRS NOAA-21,NRT,1.07,nominal,N,Moquegua,Fuera de ANP,,,False,True
