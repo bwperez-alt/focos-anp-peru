@@ -69,13 +69,20 @@ t,lat,lon,mag,prof_km,ref,anp_cercana,dist_anp_km,url,fuente
 2026-12-07 19:01,-18.191,-71.078,4.4,55,"65 km WSW of Las Yaras, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Coles",62,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugwf,USGS
 2026-11-15 13:52,-17.515,-69.791,4.1,164,"24 km E of Estique, Peru",Zona Reservada Reserva Paisajística Cerro Khapia,146,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyfr,USGS
 2026-11-19 04:08,-15.384,-76.025,4.7,10,"92 km W of San Juan, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",76,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ubyt,USGS
+2026-11-24 17:36,-15.384,-75.766,4.5,10,"64 km W of San Juan, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta San Juan",60,https://earthquake.usgs.gov/earthquakes/eventpage/us6000udcc,USGS
+2026-11-16 14:51,-15.306,-76.264,4.4,10,"118 km W of San Juan, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",78,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tymr,USGS
+2026-11-16 14:44,-14.979,-76.157,4.4,10,"100 km SSW of Santiago, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",43,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyme,USGS
+2026-11-16 14:26,-14.929,-75.948,4.6,10,"83 km WSW of Changuillo, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",25,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tym8,USGS
+2026-11-16 11:23,-14.842,-75.394,4.8,45,"26 km SW of Changuillo, Peru",Reserva Nacional San Fernando,19,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tykk,USGS
+2026-11-16 11:16,-14.945,-75.945,5.4,10,"83 km WSW of Changuillo, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",27,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tykh,USGS
+2026-11-16 01:47,-13.635,-68.534,4.3,628,"124 km NE of Quiaca, Peru",Parque Nacional Bahuaja-Sonene,113,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyie,USGS
 2026-12-15 21:43,-8.417,-80.234,4.5,35,"120 km WSW of Santiago de Cao, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Islas Macabí",105,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gr,USGS
 2026-12-10 08:16,-3.368,-77.591,4.9,10,"110 km E of Gualaquiza, Ecuador",Zona Reservada Santiago Comaina,39,https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhgr,USGS
 2026-12-07 19:01,-18.211,-71.013,4.4,62,"61 km SW of Las Yaras, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Coles",68,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugwf,USGS
 2026-12-05 16:55,-8.013,-75.459,4.7,10,"88 km NW of Campo Verde, Peru",Parque Nacional Cordillera Azul,68,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04,USGS
 2026-12-05 04:12,-1.73,-78.129,4.5,150,"18 km W of Palora, Ecuador",Parque Nacional Ichigkat Muja-Cordillera del Cóndor,176,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwi,USGS
 2026-12-04 01:34,-16.759,-69.65,4.4,210,"7 km ESE of Mazo Cruz, Peru",Zona Reservada Reserva Paisajística Cerro Khapia,70,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufka,USGS
-2026-11-24 17:36,-15.384,-75.766,4.5,10,"64 km W of San Juan, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta San Juan",60,https://earthquake.usgs.gov/earthquakes/eventpage/us6000udcc,USGS
+2026-11-24 17:36,-15.331,-75.647,4.5,10,"52 km W of San Juan, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta San Juan",48,https://earthquake.usgs.gov/earthquakes/eventpage/us6000udcc,USGS
 2026-11-22 16:35,-10.902,-75.999,5.4,114,"4 km ENE of Carhuamayo, Peru",Reserva Nacional de Junín,18,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucuf,USGS
 2026-11-22 00:51,-10.816,-75.979,5.0,118,"12 km NNE of Carhuamayo, Peru",Reserva Nacional de Junín,27,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucqu,USGS
 2026-11-22 00:09,-7.881,-74.498,4.2,146,"55 km N of Pucallpa, Peru",Parque Nacional Sierra del Divisor,101,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucqn,USGS
@@ -85,9 +92,3 @@ t,lat,lon,mag,prof_km,ref,anp_cercana,dist_anp_km,url,fuente
 2026-11-19 00:49,-2.401,-79.791,4.8,74,"24 km SSE of Guayaquil, Ecuador",Santuario Nacional los Manglares de Tumbes,125,https://earthquake.usgs.gov/earthquakes/eventpage/us6000uby4,USGS
 2026-11-18 01:07,-15.122,-75.958,5.9,13,"89 km WNW of San Juan, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",46,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyy8,USGS
 2026-11-17 13:50,-16.594,-71.266,4.1,145,"9 km WNW of Puquina, Peru",Reserva Nacional de Salinas y Aguada Blanca,57,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyu4,USGS
-2026-11-16 14:51,-15.306,-76.264,4.4,10,"118 km W of San Juan, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",78,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tymr,USGS
-2026-11-16 14:44,-14.979,-76.157,4.4,10,"100 km SSW of Santiago, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",43,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyme,USGS
-2026-11-16 14:26,-14.929,-75.948,4.6,10,"83 km WSW of Changuillo, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",25,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tym8,USGS
-2026-11-16 11:23,-14.842,-75.394,4.8,45,"26 km SW of Changuillo, Peru",Reserva Nacional San Fernando,19,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tykk,USGS
-2026-11-16 11:16,-14.945,-75.945,5.4,10,"83 km WSW of Changuillo, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",27,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tykh,USGS
-2026-11-16 01:47,-13.635,-68.534,4.3,628,"124 km NE of Quiaca, Peru",Parque Nacional Bahuaja-Sonene,113,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyie,USGS

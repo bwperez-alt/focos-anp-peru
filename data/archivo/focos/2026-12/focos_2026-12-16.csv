@@ -43,3 +43,195 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-16,01:35,2026-12-16,635,-16.47895,-71.32446,VIIRS NOAA-21,NRT,4.98,nominal,N,Arequipa,Fuera de ANP,,,False,True
 2026-12-16,01:35,2026-12-16,635,-16.48389,-71.32764,VIIRS NOAA-21,NRT,4.34,nominal,N,Arequipa,Fuera de ANP,,,False,True
 2026-12-16,01:35,2026-12-16,635,-16.74706,-70.65795,VIIRS NOAA-21,NRT,1.51,nominal,N,Moquegua,Fuera de ANP,,,False,True
+2026-12-16,12:26,2026-12-16,1726,-16.38766,-69.70222,VIIRS NOAA-21,NRT,38.95,alta,D,Puno,Fuera de ANP,,,False,True
+2026-12-16,12:26,2026-12-16,1726,-16.35214,-69.35258,VIIRS NOAA-21,NRT,2.71,nominal,D,Puno,Fuera de ANP,,,False,True
+2026-12-16,12:26,2026-12-16,1726,-16.3872,-69.69769,VIIRS NOAA-21,NRT,16.88,nominal,D,Puno,Fuera de ANP,,,False,True
+2026-12-16,12:26,2026-12-16,1726,-16.38813,-69.70699,VIIRS NOAA-21,NRT,38.95,nominal,D,Puno,Fuera de ANP,,,False,True
+2026-12-16,12:26,2026-12-16,1726,-16.3811,-69.69946,VIIRS NOAA-21,NRT,12.63,alta,D,Puno,Fuera de ANP,,,False,True
+2026-12-16,12:26,2026-12-16,1726,-16.38061,-69.6946,VIIRS NOAA-21,NRT,12.63,nominal,D,Puno,Fuera de ANP,,,False,True
+2026-12-16,12:26,2026-12-16,1726,-16.47581,-71.32545,VIIRS NOAA-21,NRT,52.74,alta,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,12:26,2026-12-16,1726,-16.4681,-71.31657,VIIRS NOAA-21,NRT,23.15,alta,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,12:26,2026-12-16,1726,-16.48215,-71.32906,VIIRS NOAA-21,NRT,11.19,nominal,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,12:26,2026-12-16,1726,-16.47436,-71.32005,VIIRS NOAA-21,NRT,46.08,alta,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,12:26,2026-12-16,1726,-16.47519,-71.32866,VIIRS NOAA-21,NRT,40.0,alta,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,12:28,2026-12-16,1728,-15.26675,-71.49981,VIIRS NOAA-21,NRT,13.19,nominal,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,12:28,2026-12-16,1728,-15.07471,-71.11852,VIIRS NOAA-21,NRT,8.7,nominal,D,Cusco,Fuera de ANP,,,False,True
+2026-12-16,12:28,2026-12-16,1728,-14.83794,-69.68658,VIIRS NOAA-21,NRT,9.21,nominal,D,Puno,Fuera de ANP,,,False,True
+2026-12-16,12:28,2026-12-16,1728,-14.83724,-69.68745,VIIRS NOAA-21,NRT,8.51,nominal,D,Puno,Fuera de ANP,,,False,True
+2026-12-16,12:28,2026-12-16,1728,-14.6535,-71.65619,VIIRS NOAA-21,NRT,17.94,nominal,D,Cusco,Fuera de ANP,,,False,True
+2026-12-16,12:28,2026-12-16,1728,-14.65245,-71.65601,VIIRS NOAA-21,NRT,17.27,nominal,D,Cusco,Fuera de ANP,,,False,True
+2026-12-16,13:23,2026-12-16,1823,-17.49156,-71.35905,VIIRS NOAA-20,NRT,13.8,nominal,D,Moquegua,Fuera de ANP,,,True,False
+2026-12-16,13:23,2026-12-16,1823,-16.38978,-69.69781,VIIRS NOAA-20,NRT,5.45,baja,D,Puno,Fuera de ANP,,,False,False
+2026-12-16,13:23,2026-12-16,1823,-16.38315,-69.69887,VIIRS NOAA-20,NRT,9.52,baja,D,Puno,Fuera de ANP,,,False,False
+2026-12-16,13:23,2026-12-16,1823,-16.48328,-71.3237,VIIRS NOAA-20,NRT,20.85,baja,D,Arequipa,Fuera de ANP,,,False,False
+2026-12-16,13:23,2026-12-16,1823,-16.47941,-71.32053,VIIRS NOAA-20,NRT,20.85,baja,D,Arequipa,Fuera de ANP,,,False,False
+2026-12-16,13:23,2026-12-16,1823,-16.4805,-71.3279,VIIRS NOAA-20,NRT,12.66,baja,D,Arequipa,Fuera de ANP,,,False,False
+2026-12-16,13:23,2026-12-16,1823,-16.47608,-71.32104,VIIRS NOAA-20,NRT,19.17,baja,D,Arequipa,Fuera de ANP,,,False,False
+2026-12-16,13:23,2026-12-16,1823,-16.47662,-71.32472,VIIRS NOAA-20,NRT,19.17,baja,D,Arequipa,Fuera de ANP,,,False,False
+2026-12-16,13:23,2026-12-16,1823,-16.47166,-71.31416,VIIRS NOAA-20,NRT,8.09,nominal,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,13:23,2026-12-16,1823,-16.4722,-71.31785,VIIRS NOAA-20,NRT,8.09,nominal,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,13:23,2026-12-16,1823,-16.47275,-71.32154,VIIRS NOAA-20,NRT,19.17,nominal,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,13:23,2026-12-16,1823,-16.47329,-71.32523,VIIRS NOAA-20,NRT,19.17,baja,D,Arequipa,Fuera de ANP,,,False,False
+2026-12-16,13:23,2026-12-16,1823,-16.46833,-71.31468,VIIRS NOAA-20,NRT,17.75,nominal,D,Arequipa,Zona de amortiguamiento,Reserva Nacional de Salinas y Aguada Blanca,Zona de amortiguamiento,False,True
+2026-12-16,13:23,2026-12-16,1823,-16.46888,-71.31837,VIIRS NOAA-20,NRT,17.75,nominal,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,13:23,2026-12-16,1823,-16.46942,-71.32206,VIIRS NOAA-20,NRT,11.95,nominal,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,13:23,2026-12-16,1823,-15.27076,-70.47337,VIIRS NOAA-20,NRT,1.16,nominal,D,Puno,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-14.6136,-71.03688,VIIRS NOAA-20,NRT,4.16,nominal,D,Puno,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-14.849,-74.22757,VIIRS NOAA-20,NRT,3.55,nominal,D,Ayacucho,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-14.02636,-75.17558,VIIRS NOAA-20,NRT,9.71,nominal,D,Huancavelica,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-13.68715,-73.04832,VIIRS NOAA-20,NRT,6.81,nominal,D,Apurimac,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-13.68374,-73.04895,VIIRS NOAA-20,NRT,6.81,nominal,D,Apurimac,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-13.88631,-75.30485,VIIRS NOAA-20,NRT,8.67,baja,D,Huancavelica,Fuera de ANP,,,False,False
+2026-12-16,13:25,2026-12-16,1825,-13.45287,-73.19412,VIIRS NOAA-20,NRT,5.77,nominal,D,Apurimac,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-13.78604,-76.17039,VIIRS NOAA-20,NRT,13.75,nominal,D,Ica,Fuera de ANP,,,True,False
+2026-12-16,13:25,2026-12-16,1825,-13.42999,-73.82394,VIIRS NOAA-20,NRT,31.14,nominal,D,Apurimac,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-13.42581,-73.8197,VIIRS NOAA-20,NRT,22.51,baja,D,Apurimac,Fuera de ANP,,,False,False
+2026-12-16,13:25,2026-12-16,1825,-13.42642,-73.82408,VIIRS NOAA-20,NRT,31.14,baja,D,Apurimac,Fuera de ANP,,,False,False
+2026-12-16,13:25,2026-12-16,1825,-13.64414,-76.0983,VIIRS NOAA-20,NRT,2.16,nominal,D,Ica,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-13.26126,-75.67396,VIIRS NOAA-20,NRT,6.55,nominal,D,Huancavelica,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-13.26184,-75.67827,VIIRS NOAA-20,NRT,14.14,nominal,D,Huancavelica,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-12.89019,-73.5795,VIIRS NOAA-20,NRT,4.26,nominal,D,Ayacucho,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-12.8993,-73.99883,VIIRS NOAA-20,NRT,20.26,nominal,D,Ayacucho,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-12.89932,-73.99828,VIIRS NOAA-20,NRT,18.79,nominal,D,Ayacucho,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-12.83822,-74.61277,VIIRS NOAA-20,NRT,4.79,nominal,D,Huancavelica,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-13.00871,-75.84754,VIIRS NOAA-20,NRT,22.63,nominal,D,Lima,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-13.08407,-76.40628,VIIRS NOAA-20,NRT,2.15,baja,D,Lima,Fuera de ANP,,,False,False
+2026-12-16,13:25,2026-12-16,1825,-13.00415,-75.84333,VIIRS NOAA-20,NRT,8.12,nominal,D,Lima,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-12.07016,-74.6367,VIIRS NOAA-20,NRT,7.97,baja,D,Huancavelica,Fuera de ANP,,,False,False
+2026-12-16,13:25,2026-12-16,1825,-12.07075,-74.64095,VIIRS NOAA-20,NRT,7.97,baja,D,Huancavelica,Fuera de ANP,,,False,False
+2026-12-16,13:25,2026-12-16,1825,-12.06715,-74.64159,VIIRS NOAA-20,NRT,7.54,baja,D,Huancavelica,Fuera de ANP,,,False,False
+2026-12-16,13:25,2026-12-16,1825,-12.0188,-74.58553,VIIRS NOAA-20,NRT,5.89,nominal,D,Huancavelica,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-11.85281,-75.7708,VIIRS NOAA-20,NRT,10.01,nominal,D,Junin,Dentro de ANP,Reserva Paisajistica Nor Yauyos-Cochas,Reserva Paisajistica,False,True
+2026-12-16,13:25,2026-12-16,1825,-11.85408,-75.76841,VIIRS NOAA-20,NRT,11.94,nominal,D,Junin,Dentro de ANP,Reserva Paisajistica Nor Yauyos-Cochas,Reserva Paisajistica,False,True
+2026-12-16,13:25,2026-12-16,1825,-9.00702,-75.41576,VIIRS NOAA-20,NRT,6.52,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-8.96395,-75.35189,VIIRS NOAA-20,NRT,3.66,baja,D,Ucayali,Fuera de ANP,,,False,False
+2026-12-16,13:25,2026-12-16,1825,-8.66253,-73.91722,VIIRS NOAA-20,NRT,4.68,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-8.66198,-73.9178,VIIRS NOAA-20,NRT,5.46,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-8.66253,-73.9215,VIIRS NOAA-20,NRT,9.79,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-8.79042,-75.00517,VIIRS NOAA-20,NRT,4.72,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-8.79101,-75.00925,VIIRS NOAA-20,NRT,4.72,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-8.67333,-74.54517,VIIRS NOAA-20,NRT,5.31,nominal,D,Huanuco,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-8.67607,-75.06281,VIIRS NOAA-20,NRT,7.07,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-8.83488,-76.2224,VIIRS NOAA-20,NRT,1.92,nominal,D,Huanuco,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-8.79809,-76.20862,VIIRS NOAA-20,NRT,14.01,nominal,D,Huanuco,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-8.7943,-76.20922,VIIRS NOAA-20,NRT,14.01,nominal,D,Huanuco,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-8.97056,-78.55565,VIIRS NOAA-20,NRT,12.56,nominal,D,Ancash,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-8.53066,-76.4466,VIIRS NOAA-20,NRT,3.25,nominal,D,Huanuco,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-8.31504,-75.24207,VIIRS NOAA-20,NRT,13.4,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-8.31651,-75.24181,VIIRS NOAA-20,NRT,13.48,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-8.02813,-74.1944,VIIRS NOAA-20,NRT,11.86,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-8.11587,-74.83655,VIIRS NOAA-20,NRT,1.83,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-8.11236,-74.83706,VIIRS NOAA-20,NRT,31.75,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-8.13371,-75.03208,VIIRS NOAA-20,NRT,4.81,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-8.13017,-75.0326,VIIRS NOAA-20,NRT,4.81,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-16,13:25,2026-12-16,1825,-8.04109,-75.23882,VIIRS NOAA-20,NRT,12.16,nominal,D,Loreto,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,13:25,2026-12-16,1825,-8.03752,-75.23934,VIIRS NOAA-20,NRT,12.16,nominal,D,Loreto,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,13:25,2026-12-16,1825,-8.19658,-76.51363,VIIRS NOAA-20,NRT,3.36,baja,D,San Martin,Fuera de ANP,,,False,False
+2026-12-16,13:25,2026-12-16,1825,-8.19274,-76.51418,VIIRS NOAA-20,NRT,3.59,baja,D,San Martin,Fuera de ANP,,,False,False
+2026-12-16,13:25,2026-12-16,1825,-8.18891,-76.51472,VIIRS NOAA-20,NRT,3.59,baja,D,San Martin,Fuera de ANP,,,False,False
+2026-12-16,13:28,2026-12-16,1828,-7.67073,-76.64375,VIIRS NOAA-20,NRT,9.57,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,13:28,2026-12-16,1828,-7.61412,-76.64723,VIIRS NOAA-20,NRT,4.37,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,13:28,2026-12-16,1828,-7.14864,-76.19736,VIIRS NOAA-20,NRT,3.6,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,13:28,2026-12-16,1828,-7.19286,-76.51228,VIIRS NOAA-20,NRT,4.8,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,13:28,2026-12-16,1828,-7.15018,-76.19563,VIIRS NOAA-20,NRT,6.04,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,13:28,2026-12-16,1828,-7.1927,-76.51054,VIIRS NOAA-20,NRT,6.25,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,13:28,2026-12-16,1828,-7.18205,-76.73151,VIIRS NOAA-20,NRT,8.24,baja,D,San Martin,Fuera de ANP,,,False,False
+2026-12-16,13:28,2026-12-16,1828,-7.10493,-76.2495,VIIRS NOAA-20,NRT,9.23,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,13:28,2026-12-16,1828,-7.10017,-76.5659,VIIRS NOAA-20,NRT,4.92,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,13:28,2026-12-16,1828,-7.09995,-76.56377,VIIRS NOAA-20,NRT,4.32,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,13:28,2026-12-16,1828,-6.97922,-76.36694,VIIRS NOAA-20,NRT,4.87,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,13:28,2026-12-16,1828,-6.90893,-76.41689,VIIRS NOAA-20,NRT,6.61,nominal,D,San Martin,Fuera de ANP,,,False,True
+2026-12-16,13:28,2026-12-16,1828,-6.80667,-76.48497,VIIRS NOAA-20,NRT,11.14,nominal,D,San Martin,Fuera de ANP,,,False,True
+2026-12-16,13:28,2026-12-16,1828,-6.80288,-76.4853,VIIRS NOAA-20,NRT,11.14,nominal,D,San Martin,Fuera de ANP,,,False,True
+2026-12-16,13:28,2026-12-16,1828,-6.70452,-76.60627,VIIRS NOAA-20,NRT,4.02,nominal,D,San Martin,Fuera de ANP,,,False,True
+2026-12-16,13:28,2026-12-16,1828,-6.66797,-76.51151,VIIRS NOAA-20,NRT,6.99,nominal,D,San Martin,Fuera de ANP,,,False,True
+2026-12-16,13:28,2026-12-16,1828,-4.61944,-79.61758,VIIRS NOAA-20,NRT,4.52,nominal,D,Piura,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-16.4834,-71.32203,VIIRS NOAA-21,NRT,33.27,alta,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-16.48427,-71.32607,VIIRS NOAA-21,NRT,32.54,nominal,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-16.48693,-71.33849,VIIRS NOAA-21,NRT,9.06,baja,D,Arequipa,Fuera de ANP,,,False,False
+2026-12-16,14:08,2026-12-16,1908,-16.47826,-71.3278,VIIRS NOAA-21,NRT,32.54,alta,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-16.47651,-71.31967,VIIRS NOAA-21,NRT,33.27,nominal,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-16.48006,-71.33614,VIIRS NOAA-21,NRT,9.06,nominal,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-16.46877,-71.31337,VIIRS NOAA-21,NRT,36.61,alta,D,Arequipa,Zona de amortiguamiento,Reserva Nacional de Salinas y Aguada Blanca,Zona de amortiguamiento,False,True
+2026-12-16,14:08,2026-12-16,1908,-16.46964,-71.31739,VIIRS NOAA-21,NRT,36.61,alta,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-16.47051,-71.32142,VIIRS NOAA-21,NRT,31.86,alta,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-16.47138,-71.32545,VIIRS NOAA-21,NRT,31.86,alta,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-16.47225,-71.32951,VIIRS NOAA-21,NRT,26.35,alta,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-15.89577,-70.03054,VIIRS NOAA-21,NRT,9.03,nominal,D,Puno,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-15.89855,-70.02902,VIIRS NOAA-21,NRT,9.36,baja,D,Puno,Fuera de ANP,,,False,False
+2026-12-16,14:08,2026-12-16,1908,-16.00718,-73.17272,VIIRS NOAA-21,NRT,8.95,alta,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-15.71221,-72.55377,VIIRS NOAA-21,NRT,11.04,nominal,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-14.02584,-75.17606,VIIRS NOAA-21,NRT,15.24,alta,D,Huancavelica,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-13.87336,-75.16457,VIIRS NOAA-21,NRT,11.5,alta,D,Huancavelica,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-13.87391,-75.16744,VIIRS NOAA-21,NRT,11.5,alta,D,Huancavelica,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-13.86868,-75.16737,VIIRS NOAA-21,NRT,11.5,alta,D,Huancavelica,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-13.88512,-75.30698,VIIRS NOAA-21,NRT,3.78,nominal,D,Huancavelica,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-13.42976,-73.8229,VIIRS NOAA-21,NRT,10.36,alta,D,Apurimac,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-13.42915,-73.81981,VIIRS NOAA-21,NRT,20.17,nominal,D,Apurimac,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-13.42353,-73.82054,VIIRS NOAA-21,NRT,20.17,alta,D,Apurimac,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-13.42407,-73.82331,VIIRS NOAA-21,NRT,20.17,nominal,D,Apurimac,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-13.42459,-73.82596,VIIRS NOAA-21,NRT,10.36,nominal,D,Apurimac,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-13.69267,-75.30225,VIIRS NOAA-21,NRT,5.89,alta,D,Huancavelica,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-13.78733,-76.16886,VIIRS NOAA-21,NRT,25.11,nominal,D,Ica,Fuera de ANP,,,True,False
+2026-12-16,14:08,2026-12-16,1908,-13.78674,-76.17188,VIIRS NOAA-21,NRT,23.81,nominal,D,Ica,Fuera de ANP,,,True,False
+2026-12-16,14:08,2026-12-16,1908,-13.26079,-75.67662,VIIRS NOAA-21,NRT,5.08,baja,D,Huancavelica,Fuera de ANP,,,False,False
+2026-12-16,14:08,2026-12-16,1908,-12.89887,-73.99799,VIIRS NOAA-21,NRT,7.75,nominal,D,Ayacucho,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-12.91493,-74.49651,VIIRS NOAA-21,NRT,3.71,nominal,D,Huancavelica,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-12.72727,-73.79228,VIIRS NOAA-21,NRT,9.95,nominal,D,Ayacucho,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-12.83757,-74.6115,VIIRS NOAA-21,NRT,9.68,nominal,D,Huancavelica,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-12.83903,-74.60957,VIIRS NOAA-21,NRT,4.74,nominal,D,Huancavelica,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-12.83948,-74.61188,VIIRS NOAA-21,NRT,4.74,nominal,D,Huancavelica,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-12.74183,-74.36349,VIIRS NOAA-21,NRT,2.55,baja,D,Huancavelica,Fuera de ANP,,,False,False
+2026-12-16,14:08,2026-12-16,1908,-12.25207,-74.86485,VIIRS NOAA-21,NRT,15.06,alta,D,Huancavelica,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-12.25304,-74.86426,VIIRS NOAA-21,NRT,15.49,alta,D,Huancavelica,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-12.06897,-74.63647,VIIRS NOAA-21,NRT,19.84,nominal,D,Huancavelica,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-12.06958,-74.63971,VIIRS NOAA-21,NRT,13.99,nominal,D,Huancavelica,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-12.06418,-74.64062,VIIRS NOAA-21,NRT,13.99,alta,D,Huancavelica,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-12.16125,-76.17642,VIIRS NOAA-21,NRT,12.67,nominal,D,Lima,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-12.1633,-76.17648,VIIRS NOAA-21,NRT,6.07,nominal,D,Lima,Fuera de ANP,,,False,True
+2026-12-16,14:08,2026-12-16,1908,-12.09012,-76.21534,VIIRS NOAA-21,NRT,5.06,baja,D,Lima,Fuera de ANP,,,False,False
+2026-12-16,14:08,2026-12-16,1908,-11.84684,-75.77174,VIIRS NOAA-21,NRT,3.49,nominal,D,Junin,Dentro de ANP,Reserva Paisajistica Nor Yauyos-Cochas,Reserva Paisajistica,False,True
+2026-12-16,14:08,2026-12-16,1908,-11.84736,-75.77459,VIIRS NOAA-21,NRT,3.49,nominal,D,Junin,Dentro de ANP,Reserva Paisajistica Nor Yauyos-Cochas,Reserva Paisajistica,False,True
+2026-12-16,14:10,2026-12-16,1910,-10.64878,-73.73914,VIIRS NOAA-21,NRT,9.12,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-16,14:10,2026-12-16,1910,-10.07734,-77.50822,VIIRS NOAA-21,NRT,11.38,nominal,D,Ancash,Fuera de ANP,,,False,True
+2026-12-16,14:10,2026-12-16,1910,-9.1129,-73.7083,VIIRS NOAA-21,NRT,6.83,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-16,14:10,2026-12-16,1910,-9.1114,-73.70991,VIIRS NOAA-21,NRT,4.36,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-16,14:10,2026-12-16,1910,-9.12889,-75.92771,VIIRS NOAA-21,NRT,3.07,nominal,D,Huanuco,Fuera de ANP,,,False,True
+2026-12-16,14:10,2026-12-16,1910,-8.89309,-76.21464,VIIRS NOAA-21,NRT,1.91,nominal,D,Huanuco,Fuera de ANP,,,False,True
+2026-12-16,14:10,2026-12-16,1910,-8.83027,-76.21952,VIIRS NOAA-21,NRT,4.1,nominal,D,Huanuco,Fuera de ANP,,,False,True
+2026-12-16,14:10,2026-12-16,1910,-8.79486,-76.21185,VIIRS NOAA-21,NRT,10.45,alta,D,Huanuco,Fuera de ANP,,,False,True
+2026-12-16,14:10,2026-12-16,1910,-8.78969,-76.21265,VIIRS NOAA-21,NRT,10.45,nominal,D,Huanuco,Fuera de ANP,,,False,True
+2026-12-16,14:10,2026-12-16,1910,-8.47956,-74.86766,VIIRS NOAA-21,NRT,6.03,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-16,14:10,2026-12-16,1910,-8.72553,-76.26939,VIIRS NOAA-21,NRT,4.0,nominal,D,Huanuco,Fuera de ANP,,,False,True
+2026-12-16,14:10,2026-12-16,1910,-8.59894,-76.32796,VIIRS NOAA-21,NRT,4.97,nominal,D,Huanuco,Fuera de ANP,,,False,True
+2026-12-16,14:10,2026-12-16,1910,-8.10191,-74.19446,VIIRS NOAA-21,NRT,18.11,alta,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-16,14:10,2026-12-16,1910,-8.09862,-74.19447,VIIRS NOAA-21,NRT,17.6,alta,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-16,14:10,2026-12-16,1910,-8.12672,-75.01307,VIIRS NOAA-21,NRT,5.15,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-16,14:10,2026-12-16,1910,-8.08368,-74.96866,VIIRS NOAA-21,NRT,7.27,nominal,D,Ucayali,Fuera de ANP,,,True,False
+2026-12-16,14:10,2026-12-16,1910,-8.13333,-76.26232,VIIRS NOAA-21,NRT,2.75,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,14:10,2026-12-16,1910,-8.13303,-76.67501,VIIRS NOAA-21,NRT,1.55,nominal,D,San Martin,Fuera de ANP,,,False,True
+2026-12-16,14:10,2026-12-16,1910,-7.67039,-76.64653,VIIRS NOAA-21,NRT,8.72,alta,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,14:10,2026-12-16,1910,-7.35255,-76.21825,VIIRS NOAA-21,NRT,6.14,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,14:10,2026-12-16,1910,-7.23825,-76.21436,VIIRS NOAA-21,NRT,5.04,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,14:10,2026-12-16,1910,-6.99713,-75.19778,VIIRS NOAA-21,NRT,4.68,nominal,D,Loreto,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,14:10,2026-12-16,1910,-7.15962,-76.35014,VIIRS NOAA-21,NRT,16.08,alta,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,14:10,2026-12-16,1910,-7.16397,-76.37495,VIIRS NOAA-21,NRT,5.88,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,14:10,2026-12-16,1910,-7.10365,-76.24855,VIIRS NOAA-21,NRT,4.36,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,14:10,2026-12-16,1910,-7.10419,-76.25158,VIIRS NOAA-21,NRT,4.36,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,14:10,2026-12-16,1910,-6.76999,-75.13121,VIIRS NOAA-21,NRT,8.2,nominal,D,Loreto,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,14:10,2026-12-16,1910,-6.77069,-75.1352,VIIRS NOAA-21,NRT,7.19,nominal,D,Loreto,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,14:10,2026-12-16,1910,-6.9741,-76.33938,VIIRS NOAA-21,NRT,6.18,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,14:10,2026-12-16,1910,-6.96883,-76.34028,VIIRS NOAA-21,NRT,8.31,alta,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,14:10,2026-12-16,1910,-6.96942,-76.34373,VIIRS NOAA-21,NRT,8.31,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,14:10,2026-12-16,1910,-6.90552,-76.38157,VIIRS NOAA-21,NRT,10.44,alta,D,San Martin,Fuera de ANP,,,False,True
+2026-12-16,14:10,2026-12-16,1910,-6.84961,-76.06771,VIIRS NOAA-21,NRT,3.9,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,14:10,2026-12-16,1910,-6.84718,-76.06927,VIIRS NOAA-21,NRT,5.49,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,14:10,2026-12-16,1910,-6.84659,-76.4144,VIIRS NOAA-21,NRT,10.03,alta,D,San Martin,Fuera de ANP,,,False,True
+2026-12-16,14:10,2026-12-16,1910,-6.80501,-76.48613,VIIRS NOAA-21,NRT,3.82,nominal,D,San Martin,Fuera de ANP,,,False,True
+2026-12-16,14:10,2026-12-16,1910,-6.73698,-76.15199,VIIRS NOAA-21,NRT,16.75,alta,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,14:10,2026-12-16,1910,-6.71785,-76.16903,VIIRS NOAA-21,NRT,4.84,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,14:10,2026-12-16,1910,-6.6949,-76.16395,VIIRS NOAA-21,NRT,3.71,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-16,14:10,2026-12-16,1910,-6.70173,-76.60957,VIIRS NOAA-21,NRT,29.31,alta,D,San Martin,Fuera de ANP,,,False,True
+2026-12-16,14:10,2026-12-16,1910,-6.05183,-74.06894,VIIRS NOAA-21,NRT,6.57,nominal,D,Loreto,Fuera de ANP,,,False,True
+2026-12-16,14:10,2026-12-16,1910,-6.0528,-74.06751,VIIRS NOAA-21,NRT,7.79,nominal,D,Loreto,Fuera de ANP,,,False,True
+2026-12-16,14:10,2026-12-16,1910,-6.91267,-79.49905,VIIRS NOAA-21,NRT,6.67,nominal,D,Lambayeque,Fuera de ANP,,,False,True
