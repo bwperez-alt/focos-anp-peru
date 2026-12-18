@@ -1,0 +1,9 @@
+fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confianza,daynight,departamento,zona,area,categoria,persistente,valido
+2026-12-18,00:57,2026-12-18,557,-8.14866,-75.35991,VIIRS NOAA-21,NRT,2.31,nominal,N,Ucayali,Fuera de ANP,,,False,True
+2026-12-18,00:57,2026-12-18,557,-11.37534,-75.7795,VIIRS NOAA-21,NRT,1.6,nominal,N,Junin,Fuera de ANP,,,True,False
+2026-12-18,00:57,2026-12-18,557,-11.37452,-75.77832,VIIRS NOAA-21,NRT,1.7,nominal,N,Junin,Fuera de ANP,,,True,False
+2026-12-18,00:59,2026-12-18,559,-13.59589,-71.72477,VIIRS NOAA-21,NRT,0.63,nominal,N,Cusco,Fuera de ANP,,,False,True
+2026-12-18,00:59,2026-12-18,559,-13.59925,-71.72536,VIIRS NOAA-21,NRT,0.63,nominal,N,Cusco,Fuera de ANP,,,False,True
+2026-12-18,00:59,2026-12-18,559,-15.19563,-73.18941,VIIRS NOAA-21,NRT,1.56,nominal,N,Ayacucho,Zona de amortiguamiento,Reserva Paisajistica Subcuenca del Cotahuasi,Zona de amortiguamiento,False,True
+2026-12-18,00:59,2026-12-18,559,-16.2573,-71.68687,VIIRS NOAA-21,NRT,0.62,nominal,N,Arequipa,Fuera de ANP,,,True,False
+2026-12-18,00:59,2026-12-18,559,-16.25788,-71.68324,VIIRS NOAA-21,NRT,0.62,nominal,N,Arequipa,Fuera de ANP,,,False,True
