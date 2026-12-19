@@ -1,0 +1,9 @@
+fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confianza,daynight,departamento,zona,area,categoria,persistente,valido
+2026-12-19,00:37,2026-12-19,537,-8.57766,-74.89754,VIIRS NOAA-21,NRT,1.38,nominal,N,Ucayali,Fuera de ANP,,,False,True
+2026-12-19,00:37,2026-12-19,537,-12.87844,-73.89933,VIIRS NOAA-21,NRT,1.29,nominal,N,Ayacucho,Fuera de ANP,,,False,True
+2026-12-19,00:37,2026-12-19,537,-13.13443,-75.69053,VIIRS NOAA-21,NRT,1.73,nominal,N,Huancavelica,Fuera de ANP,,,False,True
+2026-12-19,00:37,2026-12-19,537,-13.14044,-75.68974,VIIRS NOAA-21,NRT,1.02,nominal,N,Huancavelica,Fuera de ANP,,,False,True
+2026-12-19,00:37,2026-12-19,537,-15.78535,-71.8567,VIIRS NOAA-21,NRT,0.89,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-19,00:37,2026-12-19,537,-16.36263,-69.34862,VIIRS NOAA-21,NRT,1.01,nominal,N,Puno,Fuera de ANP,,,False,True
+2026-12-19,00:40,2026-12-19,540,-16.25663,-71.68571,VIIRS NOAA-21,NRT,1.39,nominal,N,Arequipa,Fuera de ANP,,,True,False
+2026-12-19,00:40,2026-12-19,540,-16.38302,-71.72269,VIIRS NOAA-21,NRT,0.59,nominal,N,Arequipa,Fuera de ANP,,,False,True
