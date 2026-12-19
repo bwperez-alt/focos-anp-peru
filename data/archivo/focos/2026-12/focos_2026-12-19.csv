@@ -7,3 +7,24 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-19,00:37,2026-12-19,537,-16.36263,-69.34862,VIIRS NOAA-21,NRT,1.01,nominal,N,Puno,Fuera de ANP,,,False,True
 2026-12-19,00:40,2026-12-19,540,-16.25663,-71.68571,VIIRS NOAA-21,NRT,1.39,nominal,N,Arequipa,Fuera de ANP,,,True,False
 2026-12-19,00:40,2026-12-19,540,-16.38302,-71.72269,VIIRS NOAA-21,NRT,0.59,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-19,01:33,2026-12-19,633,-6.57335,-76.48264,VIIRS NOAA-20,NRT,1.61,nominal,N,San Martin,Fuera de ANP,,,False,True
+2026-12-19,01:33,2026-12-19,633,-6.57665,-76.48316,VIIRS NOAA-20,NRT,1.61,nominal,N,San Martin,Fuera de ANP,,,False,True
+2026-12-19,01:33,2026-12-19,633,-6.70162,-76.61665,VIIRS NOAA-20,NRT,0.47,nominal,N,San Martin,Fuera de ANP,,,False,True
+2026-12-19,01:33,2026-12-19,633,-7.94511,-74.26369,VIIRS NOAA-20,NRT,0.73,nominal,N,Ucayali,Zona de amortiguamiento,Parque Nacional Sierra del Divisor,Zona de amortiguamiento,False,True
+2026-12-19,01:33,2026-12-19,633,-8.05155,-75.08011,VIIRS NOAA-20,NRT,1.67,nominal,N,Ucayali,Fuera de ANP,,,False,True
+2026-12-19,01:33,2026-12-19,633,-8.17345,-74.96995,VIIRS NOAA-20,NRT,0.66,nominal,N,Ucayali,Fuera de ANP,,,False,True
+2026-12-19,01:33,2026-12-19,633,-8.12237,-75.32452,VIIRS NOAA-20,NRT,0.73,nominal,N,Loreto,Fuera de ANP,,,False,True
+2026-12-19,01:33,2026-12-19,633,-8.73079,-74.301,VIIRS NOAA-20,NRT,1.17,nominal,N,Ucayali,Fuera de ANP,,,False,True
+2026-12-19,01:33,2026-12-19,633,-8.39738,-77.59789,VIIRS NOAA-20,NRT,1.76,nominal,N,Ancash,Fuera de ANP,,,False,True
+2026-12-19,01:33,2026-12-19,633,-8.39685,-77.60119,VIIRS NOAA-20,NRT,1.76,nominal,N,Ancash,Fuera de ANP,,,False,True
+2026-12-19,01:33,2026-12-19,633,-9.92786,-76.42098,VIIRS NOAA-20,NRT,1.3,nominal,N,Huanuco,Fuera de ANP,,,False,True
+2026-12-19,01:35,2026-12-19,635,-13.13456,-75.69145,VIIRS NOAA-20,NRT,1.36,nominal,N,Huancavelica,Fuera de ANP,,,False,True
+2026-12-19,01:35,2026-12-19,635,-13.1352,-75.68707,VIIRS NOAA-20,NRT,1.52,nominal,N,Huancavelica,Fuera de ANP,,,False,True
+2026-12-19,01:35,2026-12-19,635,-13.13858,-75.68805,VIIRS NOAA-20,NRT,1.52,nominal,N,Huancavelica,Fuera de ANP,,,False,True
+2026-12-19,01:35,2026-12-19,635,-13.78386,-76.16888,VIIRS NOAA-20,NRT,3.52,nominal,N,Ica,Fuera de ANP,,,True,False
+2026-12-19,01:35,2026-12-19,635,-13.78727,-76.16943,VIIRS NOAA-20,NRT,3.52,nominal,N,Ica,Fuera de ANP,,,True,False
+2026-12-19,01:35,2026-12-19,635,-13.78682,-76.17191,VIIRS NOAA-20,NRT,2.7,nominal,N,Ica,Fuera de ANP,,,True,False
+2026-12-19,01:35,2026-12-19,635,-13.78738,-76.16814,VIIRS NOAA-20,NRT,2.7,nominal,N,Ica,Fuera de ANP,,,True,False
+2026-12-19,01:35,2026-12-19,635,-15.78566,-71.85564,VIIRS NOAA-20,NRT,0.88,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-19,01:35,2026-12-19,635,-11.37624,-75.77902,VIIRS NOAA-20,NRT,1.0,nominal,N,Junin,Fuera de ANP,,,True,False
+2026-12-19,01:35,2026-12-19,635,-12.87936,-73.89706,VIIRS NOAA-20,NRT,1.38,nominal,N,Ayacucho,Fuera de ANP,,,False,True
