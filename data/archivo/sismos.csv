@@ -80,10 +80,11 @@ t,lat,lon,mag,prof_km,ref,anp_cercana,dist_anp_km,url,fuente
 2026-11-18 01:07,-15.122,-75.958,5.9,13,"89 km WNW of San Juan, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",46,https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyy8,USGS
 2026-11-19 04:08,-15.385,-76.015,4.6,10,"91 km W of San Juan, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Lomitas",76,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ubyt,USGS
 2026-11-19 00:49,-2.401,-79.791,4.8,74,"24 km SSE of Guayaquil, Ecuador",Santuario Nacional los Manglares de Tumbes,125,https://earthquake.usgs.gov/earthquakes/eventpage/us6000uby4,USGS
+2026-12-05 16:55,-8.013,-75.459,4.7,10,"88 km NW of Campo Verde, Peru",Parque Nacional Cordillera Azul,68,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04,USGS
 2026-12-15 21:43,-8.417,-80.234,4.5,35,"120 km WSW of Santiago de Cao, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Islas Macabí",105,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gr,USGS
 2026-12-10 08:16,-3.368,-77.591,4.9,10,"110 km E of Gualaquiza, Ecuador",Zona Reservada Santiago Comaina,39,https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhgr,USGS
 2026-12-07 19:01,-18.211,-71.013,4.4,62,"61 km SW of Las Yaras, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Coles",68,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugwf,USGS
-2026-12-05 16:55,-8.013,-75.459,4.7,10,"88 km NW of Campo Verde, Peru",Parque Nacional Cordillera Azul,68,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04,USGS
+2026-12-05 16:55,-7.991,-75.535,4.7,10,"92 km SW of Contamana, Peru",Parque Nacional Cordillera Azul,60,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04,USGS
 2026-12-05 04:12,-1.73,-78.129,4.5,150,"18 km W of Palora, Ecuador",Parque Nacional Ichigkat Muja-Cordillera del Cóndor,176,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwi,USGS
 2026-12-04 01:34,-16.759,-69.65,4.4,210,"7 km ESE of Mazo Cruz, Peru",Zona Reservada Reserva Paisajística Cerro Khapia,70,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufka,USGS
 2026-11-24 17:36,-15.331,-75.647,4.5,10,"52 km W of San Juan, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta San Juan",48,https://earthquake.usgs.gov/earthquakes/eventpage/us6000udcc,USGS
