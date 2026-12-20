@@ -1,0 +1,6 @@
+fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confianza,daynight,departamento,zona,area,categoria,persistente,valido
+2026-12-20,01:58,2026-12-20,658,-13.78324,-76.17044,VIIRS NOAA-21,NRT,2.1,nominal,N,Ica,Fuera de ANP,,,True,False
+2026-12-20,01:58,2026-12-20,658,-13.78881,-76.17113,VIIRS NOAA-21,NRT,2.98,nominal,N,Ica,Fuera de ANP,,,True,False
+2026-12-20,01:58,2026-12-20,658,-13.78925,-76.1674,VIIRS NOAA-21,NRT,2.4,nominal,N,Ica,Fuera de ANP,,,True,False
+2026-12-20,02:01,2026-12-20,701,-11.83941,-72.94725,VIIRS NOAA-21,NRT,1.83,nominal,N,Cusco,Fuera de ANP,,,False,True
+2026-12-20,02:01,2026-12-20,701,-11.84605,-72.94818,VIIRS NOAA-21,NRT,1.83,nominal,N,Cusco,Fuera de ANP,,,False,True
