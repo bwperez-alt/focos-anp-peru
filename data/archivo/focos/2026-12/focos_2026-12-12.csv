@@ -2,7 +2,7 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-12,00:27,2026-12-12,527,-9.51113,-73.55988,VIIRS NOAA-20,NRT,2.11,nominal,N,Ucayali,Fuera de ANP,,,False,True
 2026-12-12,00:27,2026-12-12,527,-9.51819,-73.56126,VIIRS NOAA-20,NRT,2.11,nominal,N,Ucayali,Fuera de ANP,,,False,True
 2026-12-12,00:27,2026-12-12,527,-11.83861,-72.95187,VIIRS NOAA-20,NRT,2.39,nominal,N,Cusco,Fuera de ANP,,,False,True
-2026-12-12,00:27,2026-12-12,527,-11.83979,-72.94624,VIIRS NOAA-20,NRT,2.11,nominal,N,Cusco,Fuera de ANP,,,False,True
+2026-12-12,00:27,2026-12-12,527,-11.83979,-72.94624,VIIRS NOAA-20,NRT,2.11,nominal,N,Cusco,Fuera de ANP,,,True,False
 2026-12-12,01:07,2026-12-12,607,-6.7041,-76.61308,VIIRS NOAA-21,NRT,2.25,nominal,N,San Martin,Fuera de ANP,,,False,True
 2026-12-12,01:07,2026-12-12,607,-8.08502,-75.21363,VIIRS NOAA-21,NRT,2.03,nominal,N,Loreto,Fuera de ANP,,,False,True
 2026-12-12,01:07,2026-12-12,607,-8.0886,-75.21422,VIIRS NOAA-21,NRT,2.03,nominal,N,Loreto,Fuera de ANP,,,False,True
