@@ -9,7 +9,7 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-12,01:07,2026-12-12,607,-8.08928,-75.21008,VIIRS NOAA-21,NRT,1.24,nominal,N,Loreto,Fuera de ANP,,,False,True
 2026-12-12,01:07,2026-12-12,607,-8.12518,-75.01087,VIIRS NOAA-21,NRT,1.08,nominal,N,Ucayali,Fuera de ANP,,,True,False
 2026-12-12,01:07,2026-12-12,607,-8.12583,-75.00684,VIIRS NOAA-21,NRT,1.64,nominal,N,Ucayali,Fuera de ANP,,,True,False
-2026-12-12,01:07,2026-12-12,607,-8.12938,-75.00742,VIIRS NOAA-21,NRT,1.64,nominal,N,Ucayali,Fuera de ANP,,,False,True
+2026-12-12,01:07,2026-12-12,607,-8.12938,-75.00742,VIIRS NOAA-21,NRT,1.64,nominal,N,Ucayali,Fuera de ANP,,,True,False
 2026-12-12,01:07,2026-12-12,607,-8.19264,-75.0416,VIIRS NOAA-21,NRT,0.9,nominal,N,Ucayali,Fuera de ANP,,,False,True
 2026-12-12,01:07,2026-12-12,607,-8.1933,-75.03756,VIIRS NOAA-21,NRT,0.9,nominal,N,Ucayali,Fuera de ANP,,,False,True
 2026-12-12,01:07,2026-12-12,607,-9.50242,-73.5685,VIIRS NOAA-21,NRT,1.48,nominal,N,Ucayali,Fuera de ANP,,,False,True
@@ -257,7 +257,7 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-12,13:45,2026-12-12,1845,-8.05868,-74.33534,VIIRS NOAA-21,NRT,14.58,nominal,D,Ucayali,Fuera de ANP,,,False,True
 2026-12-12,13:45,2026-12-12,1845,-8.14945,-75.00037,VIIRS NOAA-21,NRT,5.35,nominal,D,Ucayali,Fuera de ANP,,,False,True
 2026-12-12,13:45,2026-12-12,1845,-8.15981,-75.08607,VIIRS NOAA-21,NRT,5.73,nominal,D,Ucayali,Fuera de ANP,,,False,True
-2026-12-12,13:45,2026-12-12,1845,-8.12957,-75.007,VIIRS NOAA-21,NRT,9.14,nominal,D,Ucayali,Fuera de ANP,,,False,True
+2026-12-12,13:45,2026-12-12,1845,-8.12957,-75.007,VIIRS NOAA-21,NRT,9.14,nominal,D,Ucayali,Fuera de ANP,,,True,False
 2026-12-12,13:45,2026-12-12,1845,-8.12585,-75.00762,VIIRS NOAA-21,NRT,9.14,nominal,D,Ucayali,Fuera de ANP,,,True,False
 2026-12-12,13:45,2026-12-12,1845,-8.0224,-74.38966,VIIRS NOAA-21,NRT,5.74,nominal,D,Ucayali,Fuera de ANP,,,False,True
 2026-12-12,13:45,2026-12-12,1845,-8.13125,-75.1125,VIIRS NOAA-21,NRT,20.35,nominal,D,Ucayali,Fuera de ANP,,,False,True

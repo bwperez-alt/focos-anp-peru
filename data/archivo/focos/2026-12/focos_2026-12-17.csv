@@ -4,7 +4,7 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-17,01:14,2026-12-17,614,-6.59733,-75.24011,VIIRS NOAA-21,NRT,0.57,nominal,N,Loreto,Fuera de ANP,,,False,True
 2026-12-17,01:14,2026-12-17,614,-6.74885,-76.11161,VIIRS NOAA-21,NRT,0.55,nominal,N,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
 2026-12-17,01:14,2026-12-17,614,-8.03752,-75.24035,VIIRS NOAA-21,NRT,0.63,nominal,N,Loreto,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
-2026-12-17,01:14,2026-12-17,614,-8.12999,-75.00748,VIIRS NOAA-21,NRT,1.14,nominal,N,Ucayali,Fuera de ANP,,,False,True
+2026-12-17,01:14,2026-12-17,614,-8.12999,-75.00748,VIIRS NOAA-21,NRT,1.14,nominal,N,Ucayali,Fuera de ANP,,,True,False
 2026-12-17,01:14,2026-12-17,614,-8.46435,-75.13119,VIIRS NOAA-21,NRT,1.14,nominal,N,Ucayali,Fuera de ANP,,,False,True
 2026-12-17,01:14,2026-12-17,614,-8.46646,-75.13134,VIIRS NOAA-21,NRT,0.67,nominal,N,Ucayali,Fuera de ANP,,,False,True
 2026-12-17,01:14,2026-12-17,614,-9.77889,-73.78032,VIIRS NOAA-21,NRT,3.37,nominal,N,Ucayali,Fuera de ANP,,,False,True

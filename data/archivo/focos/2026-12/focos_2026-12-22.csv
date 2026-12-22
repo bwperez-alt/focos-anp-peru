@@ -4,3 +4,13 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-22,00:40,2026-12-22,540,-14.59703,-71.22678,VIIRS NOAA-20,NRT,2.27,nominal,N,Cusco,Fuera de ANP,,,False,True
 2026-12-22,00:40,2026-12-22,540,-16.25499,-71.68733,VIIRS NOAA-20,NRT,0.61,nominal,N,Arequipa,Fuera de ANP,,,True,False
 2026-12-22,00:40,2026-12-22,540,-16.25468,-71.68478,VIIRS NOAA-20,NRT,1.32,nominal,N,Arequipa,Fuera de ANP,,,True,False
+2026-12-22,01:20,2026-12-22,620,-8.05898,-75.09095,VIIRS NOAA-21,NRT,1.49,nominal,N,Ucayali,Fuera de ANP,,,False,True
+2026-12-22,01:20,2026-12-22,620,-8.12982,-75.00611,VIIRS NOAA-21,NRT,0.73,nominal,N,Ucayali,Fuera de ANP,,,True,False
+2026-12-22,01:20,2026-12-22,620,-8.33053,-75.00547,VIIRS NOAA-21,NRT,1.55,nominal,N,Ucayali,Fuera de ANP,,,False,True
+2026-12-22,01:22,2026-12-22,622,-9.0525,-78.60383,VIIRS NOAA-21,NRT,2.55,nominal,N,Ancash,Fuera de ANP,,,False,True
+2026-12-22,01:22,2026-12-22,622,-9.68148,-76.62388,VIIRS NOAA-21,NRT,1.01,nominal,N,Huanuco,Fuera de ANP,,,False,True
+2026-12-22,01:22,2026-12-22,622,-11.37576,-75.77808,VIIRS NOAA-21,NRT,1.67,nominal,N,Junin,Fuera de ANP,,,True,False
+2026-12-22,01:22,2026-12-22,622,-12.0283,-74.72853,VIIRS NOAA-21,NRT,0.71,nominal,N,Junin,Fuera de ANP,,,False,True
+2026-12-22,01:22,2026-12-22,622,-12.74261,-74.4221,VIIRS NOAA-21,NRT,1.31,nominal,N,Huancavelica,Fuera de ANP,,,False,True
+2026-12-22,01:22,2026-12-22,622,-12.74317,-74.41827,VIIRS NOAA-21,NRT,1.31,nominal,N,Huancavelica,Fuera de ANP,,,False,True
+2026-12-22,01:22,2026-12-22,622,-13.64786,-74.73673,VIIRS NOAA-21,NRT,1.38,nominal,N,Ayacucho,Fuera de ANP,,,False,True
