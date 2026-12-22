@@ -82,6 +82,8 @@ t,lat,lon,mag,prof_km,ref,anp_cercana,dist_anp_km,url,fuente
 2026-11-19 00:49,-2.401,-79.791,4.8,74,"24 km SSE of Guayaquil, Ecuador",Santuario Nacional los Manglares de Tumbes,125,https://earthquake.usgs.gov/earthquakes/eventpage/us6000uby4,USGS
 2026-12-05 16:55,-8.013,-75.459,4.7,10,"88 km NW of Campo Verde, Peru",Parque Nacional Cordillera Azul,68,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04,USGS
 2026-12-10 08:16,-3.368,-77.591,4.9,10,"110 km E of Gualaquiza, Ecuador",Zona Reservada Santiago Comaina,39,https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhgr,USGS
+2026-11-21 00:12,-10.906,-76.013,4.9,107,"2 km ENE of Carhuamayo, Peru",Reserva Nacional de Junín,17,https://earthquake.usgs.gov/earthquakes/eventpage/us6000uchd,USGS
+2026-11-20 19:09,-10.837,-75.942,6.7,125,"13 km NE of Carhuamayo, Peru",Reserva Nacional de Junín,28,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucfm,USGS
 2026-12-21 13:13,-5.193,-78.565,4.3,10,"48 km NNW of La Peca, Peru",Reserva Comunal Chayu Naín,45,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pb,USGS
 2026-12-20 23:08,-15.957,-71.956,4.2,120,"8 km NE of Lluta, Peru",Reserva Nacional de Salinas y Aguada Blanca,79,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7iy,USGS
 2026-12-15 21:43,-8.417,-80.234,4.5,35,"120 km WSW of Santiago de Cao, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Islas Macabí",105,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gr,USGS
@@ -94,5 +96,3 @@ t,lat,lon,mag,prof_km,ref,anp_cercana,dist_anp_km,url,fuente
 2026-11-22 16:35,-10.902,-75.999,5.4,114,"4 km ENE of Carhuamayo, Peru",Reserva Nacional de Junín,18,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucuf,USGS
 2026-11-22 00:51,-10.816,-75.979,5.0,118,"12 km NNE of Carhuamayo, Peru",Reserva Nacional de Junín,27,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucqu,USGS
 2026-11-22 00:09,-7.881,-74.498,4.2,146,"55 km N of Pucallpa, Peru",Parque Nacional Sierra del Divisor,101,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucqn,USGS
-2026-11-21 00:12,-10.906,-76.013,4.9,107,"2 km ENE of Carhuamayo, Peru",Reserva Nacional de Junín,17,https://earthquake.usgs.gov/earthquakes/eventpage/us6000uchd,USGS
-2026-11-20 19:09,-10.837,-75.942,6.7,125,"13 km NE of Carhuamayo, Peru",Reserva Nacional de Junín,28,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucfm,USGS
