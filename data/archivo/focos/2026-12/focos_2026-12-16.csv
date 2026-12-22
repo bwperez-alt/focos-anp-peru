@@ -18,7 +18,7 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-16,00:52,2026-12-16,552,-13.78359,-76.17351,VIIRS NOAA-20,NRT,1.47,nominal,N,Ica,Fuera de ANP,,,False,True
 2026-12-16,00:52,2026-12-16,552,-13.78426,-76.17016,VIIRS NOAA-20,NRT,1.47,nominal,N,Ica,Fuera de ANP,,,True,False
 2026-12-16,00:52,2026-12-16,552,-15.57768,-70.1144,VIIRS NOAA-20,NRT,0.88,nominal,N,Puno,Fuera de ANP,,,False,True
-2026-12-16,00:52,2026-12-16,552,-16.25568,-71.68674,VIIRS NOAA-20,NRT,1.6,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-16,00:52,2026-12-16,552,-16.25568,-71.68674,VIIRS NOAA-20,NRT,1.6,nominal,N,Arequipa,Fuera de ANP,,,True,False
 2026-12-16,00:52,2026-12-16,552,-16.2562,-71.6846,VIIRS NOAA-20,NRT,1.31,nominal,N,Arequipa,Fuera de ANP,,,True,False
 2026-12-16,00:52,2026-12-16,552,-16.47512,-71.32616,VIIRS NOAA-20,NRT,1.91,nominal,N,Arequipa,Fuera de ANP,,,False,True
 2026-12-16,00:52,2026-12-16,552,-16.47596,-71.32143,VIIRS NOAA-20,NRT,1.91,nominal,N,Arequipa,Fuera de ANP,,,False,True

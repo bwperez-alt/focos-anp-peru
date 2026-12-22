@@ -7,7 +7,7 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-15,01:09,2026-12-15,609,-12.89365,-74.02096,VIIRS NOAA-20,NRT,0.54,nominal,N,Ayacucho,Fuera de ANP,,,False,True
 2026-12-15,01:09,2026-12-15,609,-13.7835,-76.16918,VIIRS NOAA-20,NRT,2.29,nominal,N,Ica,Fuera de ANP,,,True,False
 2026-12-15,01:09,2026-12-15,609,-13.78735,-76.16991,VIIRS NOAA-20,NRT,2.29,nominal,N,Ica,Fuera de ANP,,,True,False
-2026-12-15,01:12,2026-12-15,612,-16.25573,-71.68422,VIIRS NOAA-20,NRT,1.24,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-15,01:12,2026-12-15,612,-16.25573,-71.68422,VIIRS NOAA-20,NRT,1.24,nominal,N,Arequipa,Fuera de ANP,,,True,False
 2026-12-15,01:52,2026-12-15,652,-4.87968,-79.45641,VIIRS NOAA-21,NRT,1.87,nominal,N,Piura,Fuera de ANP,,,False,True
 2026-12-15,01:52,2026-12-15,652,-6.80721,-79.65861,VIIRS NOAA-21,NRT,5.68,nominal,N,Lambayeque,Fuera de ANP,,,False,True
 2026-12-15,01:52,2026-12-15,652,-6.8102,-79.66337,VIIRS NOAA-21,NRT,15.33,nominal,N,Lambayeque,Fuera de ANP,,,False,True
