@@ -51,3 +51,9 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-23,13:38,2026-12-23,1838,-6.41508,-76.57059,VIIRS NOAA-21,NRT,6.95,nominal,D,San Martin,Fuera de ANP,,,False,True
 2026-12-23,13:38,2026-12-23,1838,-6.38091,-78.35213,VIIRS NOAA-21,NRT,4.32,nominal,D,Cajamarca,Fuera de ANP,,,False,True
 2026-12-23,13:40,2026-12-23,1840,-5.11882,-73.85493,VIIRS NOAA-21,NRT,4.24,nominal,D,Loreto,Zona de amortiguamiento,Reserva Nacional Pacaya-Samiria,Zona de amortiguamiento,False,True
+2026-12-23,14:34,2026-12-23,1934,-13.7928,-76.11691,VIIRS NOAA-20,NRT,3.26,nominal,D,Ica,Fuera de ANP,,,False,True
+2026-12-23,14:34,2026-12-23,1934,-13.79387,-76.12205,VIIRS NOAA-20,NRT,3.32,nominal,D,Ica,Fuera de ANP,,,False,True
+2026-12-23,14:34,2026-12-23,1934,-13.78978,-76.16558,VIIRS NOAA-20,NRT,4.63,nominal,D,Ica,Fuera de ANP,,,True,False
+2026-12-23,14:34,2026-12-23,1934,-13.74305,-76.20547,VIIRS NOAA-20,NRT,4.12,nominal,D,Ica,Fuera de ANP,,,False,True
+2026-12-23,14:36,2026-12-23,1936,-7.69971,-79.33087,VIIRS NOAA-20,NRT,3.41,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-23,14:36,2026-12-23,1936,-7.70017,-79.33331,VIIRS NOAA-20,NRT,4.52,nominal,D,La Libertad,Fuera de ANP,,,False,True
