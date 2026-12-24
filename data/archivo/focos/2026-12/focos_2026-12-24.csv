@@ -1,0 +1,11 @@
+fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confianza,daynight,departamento,zona,area,categoria,persistente,valido
+2026-12-24,00:46,2026-12-24,546,-16.2573,-71.6831,VIIRS NOAA-21,NRT,1.03,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-24,01:39,2026-12-24,639,-8.12814,-75.00401,VIIRS NOAA-20,NRT,1.75,nominal,N,Ucayali,Fuera de ANP,,,True,False
+2026-12-24,01:39,2026-12-24,639,-8.13177,-75.00456,VIIRS NOAA-20,NRT,1.22,nominal,N,Ucayali,Fuera de ANP,,,True,False
+2026-12-24,01:39,2026-12-24,639,-8.24398,-74.75024,VIIRS NOAA-20,NRT,1.43,nominal,N,Ucayali,Fuera de ANP,,,False,True
+2026-12-24,01:39,2026-12-24,639,-8.5322,-78.66165,VIIRS NOAA-20,NRT,3.06,nominal,N,La Libertad,Fuera de ANP,,,False,True
+2026-12-24,01:39,2026-12-24,639,-8.53551,-78.66219,VIIRS NOAA-20,NRT,3.06,nominal,N,La Libertad,Fuera de ANP,,,False,True
+2026-12-24,01:39,2026-12-24,639,-9.05784,-78.60338,VIIRS NOAA-20,NRT,1.63,nominal,N,Ancash,Fuera de ANP,,,True,False
+2026-12-24,01:41,2026-12-24,641,-13.2431,-76.29813,VIIRS NOAA-20,NRT,1.14,nominal,N,Lima,Fuera de ANP,,,True,False
+2026-12-24,01:41,2026-12-24,641,-13.7842,-76.16837,VIIRS NOAA-20,NRT,4.03,nominal,N,Ica,Fuera de ANP,,,True,False
+2026-12-24,01:41,2026-12-24,641,-13.78786,-76.16891,VIIRS NOAA-20,NRT,4.03,nominal,N,Ica,Fuera de ANP,,,True,False

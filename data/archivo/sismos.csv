@@ -87,6 +87,7 @@ t,lat,lon,mag,prof_km,ref,anp_cercana,dist_anp_km,url,fuente
 2026-11-22 16:35,-10.902,-75.999,5.4,114,"4 km ENE of Carhuamayo, Peru",Reserva Nacional de Junín,18,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucuf,USGS
 2026-11-22 00:51,-10.816,-75.979,5.0,118,"12 km NNE of Carhuamayo, Peru",Reserva Nacional de Junín,27,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucqu,USGS
 2026-11-22 00:09,-7.881,-74.498,4.2,146,"55 km N of Pucallpa, Peru",Parque Nacional Sierra del Divisor,101,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucqn,USGS
+2026-12-24 02:40,-10.74,-73.663,4.5,121,"83 km ENE of Puerto Ocopa, Peru",Parque Nacional Otishi,122,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ac,USGS
 2026-12-21 13:13,-5.193,-78.565,4.3,10,"48 km NNW of La Peca, Peru",Reserva Comunal Chayu Naín,45,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pb,USGS
 2026-12-20 23:08,-15.957,-71.956,4.2,120,"8 km NE of Lluta, Peru",Reserva Nacional de Salinas y Aguada Blanca,79,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7iy,USGS
 2026-12-15 21:43,-8.417,-80.234,4.5,35,"120 km WSW of Santiago de Cao, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Islas Macabí",105,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gr,USGS
