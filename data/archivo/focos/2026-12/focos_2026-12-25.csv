@@ -1,0 +1,3 @@
+fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confianza,daynight,departamento,zona,area,categoria,persistente,valido
+2026-12-25,01:22,2026-12-25,622,-7.83999,-77.87089,VIIRS NOAA-20,NRT,1.12,nominal,N,La Libertad,Fuera de ANP,,,False,True
+2026-12-25,01:22,2026-12-25,622,-7.83761,-77.87246,VIIRS NOAA-20,NRT,1.43,nominal,N,La Libertad,Fuera de ANP,,,False,True
