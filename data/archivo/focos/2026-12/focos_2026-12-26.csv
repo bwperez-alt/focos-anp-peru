@@ -3,3 +3,10 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-26,01:03,2026-12-26,603,-16.25827,-71.68456,VIIRS NOAA-20,NRT,0.58,nominal,N,Arequipa,Fuera de ANP,,,True,False
 2026-12-26,01:46,2026-12-26,646,-6.66004,-78.53555,VIIRS NOAA-21,NRT,0.78,nominal,N,Cajamarca,Fuera de ANP,,,False,True
 2026-12-26,01:46,2026-12-26,646,-8.19879,-78.98815,VIIRS NOAA-21,NRT,1.72,nominal,N,La Libertad,Fuera de ANP,,,False,True
+2026-12-26,12:41,2026-12-26,1741,-6.1657,-76.9674,VIIRS NOAA-21,NRT,6.9,nominal,D,San Martin,Fuera de ANP,,,False,True
+2026-12-26,12:41,2026-12-26,1741,-5.30311,-75.71393,VIIRS NOAA-21,NRT,8.09,nominal,D,Loreto,Zona de amortiguamiento,Reserva Nacional Pacaya-Samiria,Zona de amortiguamiento,False,True
+2026-12-26,12:41,2026-12-26,1741,-16.35477,-69.98248,VIIRS NOAA-21,NRT,9.69,nominal,D,Puno,Fuera de ANP,,,False,True
+2026-12-26,12:41,2026-12-26,1741,-15.93432,-70.23019,VIIRS NOAA-21,NRT,5.49,nominal,D,Puno,Fuera de ANP,,,False,True
+2026-12-26,12:41,2026-12-26,1741,-15.93341,-70.229,VIIRS NOAA-21,NRT,3.68,nominal,D,Puno,Fuera de ANP,,,False,True
+2026-12-26,12:41,2026-12-26,1741,-14.9344,-71.19229,VIIRS NOAA-21,NRT,7.98,nominal,D,Cusco,Fuera de ANP,,,False,True
+2026-12-26,12:41,2026-12-26,1741,-12.75321,-70.21004,VIIRS NOAA-21,NRT,5.52,nominal,D,Madre de Dios,Fuera de ANP,,,False,True
