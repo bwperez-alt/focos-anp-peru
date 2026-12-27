@@ -4,3 +4,50 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-27,00:46,2026-12-27,546,-11.37277,-75.7792,VIIRS NOAA-20,NRT,1.31,nominal,N,Junin,Fuera de ANP,,,True,False
 2026-12-27,01:29,2026-12-27,629,-11.3759,-75.77901,VIIRS NOAA-21,NRT,1.66,nominal,N,Junin,Fuera de ANP,,,True,False
 2026-12-27,01:29,2026-12-27,629,-13.72955,-76.19961,VIIRS NOAA-21,NRT,0.74,nominal,N,Ica,Fuera de ANP,,,False,True
+2026-12-27,13:19,2026-12-27,1819,-13.78928,-76.16721,VIIRS NOAA-20,NRT,11.98,nominal,D,Ica,Fuera de ANP,,,True,False
+2026-12-27,13:19,2026-12-27,1819,-9.92628,-76.37537,VIIRS NOAA-20,NRT,1.99,nominal,D,Huanuco,Fuera de ANP,,,False,True
+2026-12-27,13:19,2026-12-27,1819,-8.38549,-77.6403,VIIRS NOAA-20,NRT,7.06,nominal,D,Ancash,Fuera de ANP,,,False,True
+2026-12-27,13:19,2026-12-27,1819,-7.84494,-79.20493,VIIRS NOAA-20,NRT,4.17,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-27,13:19,2026-12-27,1819,-7.30321,-79.31078,VIIRS NOAA-20,NRT,2.85,nominal,D,Cajamarca,Fuera de ANP,,,False,True
+2026-12-27,13:19,2026-12-27,1819,-7.27887,-79.28352,VIIRS NOAA-20,NRT,2.06,nominal,D,Cajamarca,Fuera de ANP,,,False,True
+2026-12-27,13:21,2026-12-27,1821,-6.12557,-78.64196,VIIRS NOAA-20,NRT,4.84,nominal,D,Cajamarca,Fuera de ANP,,,False,True
+2026-12-27,13:21,2026-12-27,1821,-6.17898,-79.06983,VIIRS NOAA-20,NRT,19.29,nominal,D,Cajamarca,Fuera de ANP,,,False,True
+2026-12-27,13:21,2026-12-27,1821,-6.12534,-78.6438,VIIRS NOAA-20,NRT,3.51,nominal,D,Cajamarca,Fuera de ANP,,,False,True
+2026-12-27,13:21,2026-12-27,1821,-6.18203,-79.07099,VIIRS NOAA-20,NRT,14.92,nominal,D,Cajamarca,Fuera de ANP,,,False,True
+2026-12-27,13:21,2026-12-27,1821,-6.14137,-79.03175,VIIRS NOAA-20,NRT,7.06,nominal,D,Cajamarca,Fuera de ANP,,,False,True
+2026-12-27,13:21,2026-12-27,1821,-5.98753,-78.70354,VIIRS NOAA-20,NRT,10.5,nominal,D,Cajamarca,Fuera de ANP,,,False,True
+2026-12-27,13:21,2026-12-27,1821,-5.98843,-78.70984,VIIRS NOAA-20,NRT,10.5,nominal,D,Cajamarca,Fuera de ANP,,,False,True
+2026-12-27,13:21,2026-12-27,1821,-5.98914,-78.88876,VIIRS NOAA-20,NRT,10.63,nominal,D,Cajamarca,Fuera de ANP,,,False,True
+2026-12-27,13:21,2026-12-27,1821,-6.01275,-79.2384,VIIRS NOAA-20,NRT,23.86,nominal,D,Cajamarca,Fuera de ANP,,,False,True
+2026-12-27,13:21,2026-12-27,1821,-5.8205,-78.55736,VIIRS NOAA-20,NRT,5.59,nominal,D,Amazonas,Fuera de ANP,,,False,True
+2026-12-27,13:21,2026-12-27,1821,-5.81585,-78.55858,VIIRS NOAA-20,NRT,5.59,nominal,D,Amazonas,Fuera de ANP,,,False,True
+2026-12-27,13:21,2026-12-27,1821,-5.8658,-79.0245,VIIRS NOAA-20,NRT,28.52,nominal,D,Cajamarca,Fuera de ANP,,,False,True
+2026-12-27,14:02,2026-12-27,1902,-11.8457,-72.94601,VIIRS NOAA-21,NRT,2.15,nominal,D,Cusco,Fuera de ANP,,,True,False
+2026-12-27,14:02,2026-12-27,1902,-10.53754,-77.72806,VIIRS NOAA-21,NRT,4.51,nominal,D,Lima,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-8.40811,-78.78669,VIIRS NOAA-21,NRT,3.28,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-8.01646,-79.05236,VIIRS NOAA-21,NRT,20.26,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-7.84124,-79.20345,VIIRS NOAA-21,NRT,10.59,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-7.8436,-79.20589,VIIRS NOAA-21,NRT,6.2,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-7.68099,-79.19168,VIIRS NOAA-21,NRT,14.57,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-7.65911,-79.29896,VIIRS NOAA-21,NRT,12.32,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-7.3111,-79.33554,VIIRS NOAA-21,NRT,4.76,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-6.54294,-78.06153,VIIRS NOAA-21,NRT,12.14,nominal,D,Amazonas,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-6.54348,-78.0648,VIIRS NOAA-21,NRT,12.14,nominal,D,Amazonas,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-6.53209,-78.07468,VIIRS NOAA-21,NRT,5.32,nominal,D,Amazonas,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-6.28966,-77.92031,VIIRS NOAA-21,NRT,4.65,nominal,D,Amazonas,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-6.17281,-78.40239,VIIRS NOAA-21,NRT,42.03,nominal,D,Amazonas,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-6.14351,-78.58638,VIIRS NOAA-21,NRT,6.61,nominal,D,Cajamarca,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-6.12682,-78.58743,VIIRS NOAA-21,NRT,4.7,nominal,D,Cajamarca,Dentro de ANP,Área de Conservación Privada Comunal Cujillo,Área de Conservación Privada,False,True
+2026-12-27,14:04,2026-12-27,1904,-6.08073,-78.83977,VIIRS NOAA-21,NRT,8.43,nominal,D,Cajamarca,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-6.06953,-79.1616,VIIRS NOAA-21,NRT,3.5,nominal,D,Cajamarca,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-5.98423,-78.70956,VIIRS NOAA-21,NRT,3.61,nominal,D,Cajamarca,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-5.88474,-78.20489,VIIRS NOAA-21,NRT,6.15,nominal,D,Amazonas,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-5.86459,-78.26659,VIIRS NOAA-21,NRT,4.56,nominal,D,Amazonas,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-5.98822,-79.16158,VIIRS NOAA-21,NRT,13.55,nominal,D,Cajamarca,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-5.83796,-78.28838,VIIRS NOAA-21,NRT,4.19,nominal,D,Amazonas,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-5.98544,-79.16276,VIIRS NOAA-21,NRT,12.1,nominal,D,Cajamarca,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-5.80987,-78.22536,VIIRS NOAA-21,NRT,5.28,nominal,D,Amazonas,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-5.88539,-78.92366,VIIRS NOAA-21,NRT,8.94,nominal,D,Cajamarca,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-5.90092,-79.06905,VIIRS NOAA-21,NRT,3.84,nominal,D,Cajamarca,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-5.79245,-78.56357,VIIRS NOAA-21,NRT,5.66,nominal,D,Amazonas,Fuera de ANP,,,False,True
+2026-12-27,14:04,2026-12-27,1904,-5.69562,-79.06713,VIIRS NOAA-21,NRT,10.51,nominal,D,Cajamarca,Fuera de ANP,,,False,True
