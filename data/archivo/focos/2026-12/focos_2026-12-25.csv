@@ -40,7 +40,7 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-25,13:57,2026-12-25,1857,-8.5762,-75.07216,VIIRS NOAA-20,NRT,2.79,nominal,D,Ucayali,Fuera de ANP,,,False,True
 2026-12-25,13:57,2026-12-25,1857,-9.0594,-78.60171,VIIRS NOAA-20,NRT,3.85,nominal,D,Ancash,Fuera de ANP,,,True,False
 2026-12-25,13:57,2026-12-25,1857,-9.05266,-78.60277,VIIRS NOAA-20,NRT,5.06,nominal,D,Ancash,Fuera de ANP,,,False,True
-2026-12-25,13:57,2026-12-25,1857,-9.05102,-78.60315,VIIRS NOAA-20,NRT,4.65,nominal,D,Ancash,Fuera de ANP,,,False,True
+2026-12-25,13:57,2026-12-25,1857,-9.05102,-78.60315,VIIRS NOAA-20,NRT,4.65,nominal,D,Ancash,Fuera de ANP,,,True,False
 2026-12-25,13:57,2026-12-25,1857,-8.15915,-74.20487,VIIRS NOAA-20,NRT,27.89,nominal,D,Ucayali,Fuera de ANP,,,False,True
 2026-12-25,13:57,2026-12-25,1857,-7.79073,-79.32545,VIIRS NOAA-20,NRT,1.04,nominal,D,La Libertad,Fuera de ANP,,,False,True
 2026-12-25,13:57,2026-12-25,1857,-7.78739,-79.32597,VIIRS NOAA-20,NRT,1.04,nominal,D,La Libertad,Fuera de ANP,,,False,True
