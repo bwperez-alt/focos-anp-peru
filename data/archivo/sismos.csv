@@ -88,6 +88,7 @@ t,lat,lon,mag,prof_km,ref,anp_cercana,dist_anp_km,url,fuente
 2026-11-22 00:51,-10.816,-75.979,5.0,118,"12 km NNE of Carhuamayo, Peru",Reserva Nacional de Junín,27,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucqu,USGS
 2026-11-22 00:09,-7.881,-74.498,4.2,146,"55 km N of Pucallpa, Peru",Parque Nacional Sierra del Divisor,101,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucqn,USGS
 2026-11-24 17:36,-15.331,-75.647,4.5,10,"52 km W of San Juan, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta San Juan",48,https://earthquake.usgs.gov/earthquakes/eventpage/us6000udcc,USGS
+2026-12-04 01:34,-16.759,-69.65,4.4,210,"7 km ESE of Mazo Cruz, Peru",Zona Reservada Reserva Paisajística Cerro Khapia,70,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufka,USGS
 2026-12-27 21:10,-14.1,-74.145,4.6,85,"24 km WSW of Apongo, Peru",Reserva Nacional Pampa Galeras Barbara D' Achille,71,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y8,USGS
 2026-12-27 05:23,-17.67,-69.583,4.4,160,"41 km ENE of Palca, Peru",Zona Reservada Reserva Paisajística Cerro Khapia,153,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8t8,USGS
 2026-12-26 16:43,-15.332,-75.821,4.2,10,"70 km W of San Juan, Peru",Reserva Nacional San Fernando,62,https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8px,USGS
@@ -100,4 +101,4 @@ t,lat,lon,mag,prof_km,ref,anp_cercana,dist_anp_km,url,fuente
 2026-12-07 19:01,-18.211,-71.013,4.4,62,"61 km SW of Las Yaras, Peru","Reserva Nacional Sistema de Islas, Islotes y Puntas Guaneras - Punta Coles",68,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugwf,USGS
 2026-12-05 16:55,-7.991,-75.535,4.7,10,"92 km SW of Contamana, Peru",Parque Nacional Cordillera Azul,60,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04,USGS
 2026-12-05 04:12,-1.73,-78.129,4.5,150,"18 km W of Palora, Ecuador",Parque Nacional Ichigkat Muja-Cordillera del Cóndor,176,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwi,USGS
-2026-12-04 01:34,-16.759,-69.65,4.4,210,"7 km ESE of Mazo Cruz, Peru",Zona Reservada Reserva Paisajística Cerro Khapia,70,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufka,USGS
+2026-12-04 01:34,-16.724,-69.615,4.5,205,"10 km E of Mazo Cruz, Peru",Zona Reservada Reserva Paisajística Cerro Khapia,65,https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufka,USGS

@@ -6,3 +6,4 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-29,01:48,2026-12-29,648,-13.78377,-76.16891,VIIRS NOAA-20,NRT,2.11,nominal,N,Ica,Fuera de ANP,,,True,False
 2026-12-29,01:48,2026-12-29,648,-13.78328,-76.17243,VIIRS NOAA-20,NRT,1.26,nominal,N,Ica,Fuera de ANP,,,False,True
 2026-12-29,01:48,2026-12-29,648,-13.78778,-76.16946,VIIRS NOAA-20,NRT,2.86,nominal,N,Ica,Fuera de ANP,,,True,False
+2026-12-29,13:25,2026-12-29,1825,-7.18223,-79.55237,VIIRS NOAA-21,NRT,20.41,nominal,D,La Libertad,Fuera de ANP,,,False,True
