@@ -2,3 +2,19 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-30,00:31,2026-12-30,531,-16.25821,-71.68546,VIIRS NOAA-21,NRT,0.92,nominal,N,Arequipa,Fuera de ANP,,,True,False
 2026-12-30,01:29,2026-12-30,629,-4.51168,-81.23224,VIIRS NOAA-20,NRT,1.15,nominal,N,Piura,Fuera de ANP,,,False,True
 2026-12-30,01:31,2026-12-30,631,-13.89618,-75.96761,VIIRS NOAA-20,NRT,0.58,nominal,N,Ica,Fuera de ANP,,,False,True
+2026-12-30,13:04,2026-12-30,1804,-14.41054,-72.09075,VIIRS NOAA-21,NRT,1.02,nominal,D,Cusco,Fuera de ANP,,,False,True
+2026-12-30,13:06,2026-12-30,1806,-13.7861,-76.16945,VIIRS NOAA-21,NRT,26.87,nominal,D,Ica,Fuera de ANP,,,True,False
+2026-12-30,13:06,2026-12-30,1806,-8.98496,-78.59068,VIIRS NOAA-21,NRT,5.72,nominal,D,Ancash,Fuera de ANP,,,False,True
+2026-12-30,13:08,2026-12-30,1808,-6.81237,-76.38036,VIIRS NOAA-21,NRT,3.96,nominal,D,San Martin,Fuera de ANP,,,False,True
+2026-12-30,13:08,2026-12-30,1808,-6.81101,-76.37828,VIIRS NOAA-21,NRT,2.98,nominal,D,San Martin,Fuera de ANP,,,False,True
+2026-12-30,14:02,2026-12-30,1902,-15.09423,-72.80931,VIIRS NOAA-20,NRT,7.12,nominal,D,Arequipa,Dentro de ANP,Reserva Paisajistica Subcuenca del Cotahuasi,Reserva Paisajistica,False,True
+2026-12-30,14:02,2026-12-30,1902,-13.78817,-76.17076,VIIRS NOAA-20,NRT,19.47,nominal,D,Ica,Fuera de ANP,,,True,False
+2026-12-30,14:02,2026-12-30,1902,-13.66719,-76.05497,VIIRS NOAA-20,NRT,4.48,nominal,D,Ica,Fuera de ANP,,,False,True
+2026-12-30,14:04,2026-12-30,1904,-13.21785,-76.32944,VIIRS NOAA-20,NRT,13.32,baja,D,Lima,Fuera de ANP,,,False,False
+2026-12-30,14:04,2026-12-30,1904,-8.40982,-78.88557,VIIRS NOAA-20,NRT,5.62,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-30,14:04,2026-12-30,1904,-6.98171,-76.37096,VIIRS NOAA-20,NRT,5.26,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-30,14:04,2026-12-30,1904,-6.92903,-76.39491,VIIRS NOAA-20,NRT,4.67,nominal,D,San Martin,Fuera de ANP,,,False,True
+2026-12-30,14:04,2026-12-30,1904,-7.39028,-79.46436,VIIRS NOAA-20,NRT,6.09,nominal,D,La Libertad,Fuera de ANP,,,False,True
+2026-12-30,14:04,2026-12-30,1904,-7.30795,-79.31232,VIIRS NOAA-20,NRT,5.51,nominal,D,Cajamarca,Fuera de ANP,,,False,True
+2026-12-30,14:04,2026-12-30,1904,-6.80842,-76.39964,VIIRS NOAA-20,NRT,49.45,nominal,D,San Martin,Fuera de ANP,,,False,True
+2026-12-30,14:04,2026-12-30,1904,-6.80413,-76.39977,VIIRS NOAA-20,NRT,49.45,nominal,D,San Martin,Fuera de ANP,,,False,True
