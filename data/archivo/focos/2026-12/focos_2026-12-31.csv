@@ -4,3 +4,20 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2026-12-31,12:45,2026-12-31,1745,-15.77901,-73.39146,VIIRS NOAA-21,NRT,1.48,baja,D,Arequipa,Fuera de ANP,,,False,False
 2026-12-31,12:45,2026-12-31,1745,-13.78632,-76.17039,VIIRS NOAA-21,NRT,5.81,nominal,D,Ica,Fuera de ANP,,,True,False
 2026-12-31,12:45,2026-12-31,1745,-13.62735,-76.17837,VIIRS NOAA-21,NRT,9.36,nominal,D,Ica,Fuera de ANP,,,False,True
+2026-12-31,13:45,2026-12-31,1845,-16.4925,-72.10574,VIIRS NOAA-20,NRT,7.22,nominal,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-31,13:45,2026-12-31,1845,-16.48993,-72.10635,VIIRS NOAA-20,NRT,5.36,nominal,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-31,13:45,2026-12-31,1845,-15.61471,-74.50081,VIIRS NOAA-20,NRT,56.04,nominal,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-31,13:45,2026-12-31,1845,-14.98485,-74.96874,VIIRS NOAA-20,NRT,9.97,baja,D,Ica,Fuera de ANP,,,False,False
+2026-12-31,13:45,2026-12-31,1845,-13.5913,-73.61179,VIIRS NOAA-20,NRT,2.73,nominal,D,Apurimac,Fuera de ANP,,,False,True
+2026-12-31,13:45,2026-12-31,1845,-13.78645,-76.16838,VIIRS NOAA-20,NRT,14.03,nominal,D,Ica,Fuera de ANP,,,True,False
+2026-12-31,13:45,2026-12-31,1845,-11.84513,-72.94543,VIIRS NOAA-20,NRT,2.11,nominal,D,Cusco,Fuera de ANP,,,True,False
+2026-12-31,13:47,2026-12-31,1847,-7.14765,-76.4156,VIIRS NOAA-20,NRT,5.83,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-31,13:47,2026-12-31,1847,-7.12309,-76.45523,VIIRS NOAA-20,NRT,3.98,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-31,13:47,2026-12-31,1847,-7.10932,-76.56483,VIIRS NOAA-20,NRT,9.13,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-31,13:47,2026-12-31,1847,-6.87183,-76.32278,VIIRS NOAA-20,NRT,10.25,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-31,13:47,2026-12-31,1847,-6.86849,-76.32329,VIIRS NOAA-20,NRT,7.74,nominal,D,San Martin,Zona de amortiguamiento,Parque Nacional Cordillera Azul,Zona de amortiguamiento,False,True
+2026-12-31,14:25,2026-12-31,1925,-15.61296,-74.49946,VIIRS NOAA-21,NRT,10.33,nominal,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-31,14:25,2026-12-31,1925,-15.61202,-74.50371,VIIRS NOAA-21,NRT,14.83,nominal,D,Arequipa,Fuera de ANP,,,False,True
+2026-12-31,14:25,2026-12-31,1925,-13.78742,-76.16868,VIIRS NOAA-21,NRT,4.94,nominal,D,Ica,Fuera de ANP,,,True,False
+2026-12-31,14:27,2026-12-31,1927,-6.97155,-76.46922,VIIRS NOAA-21,NRT,6.41,nominal,D,San Martin,Fuera de ANP,,,False,True
+2026-12-31,14:29,2026-12-31,1929,-5.83881,-79.29185,VIIRS NOAA-21,NRT,6.01,nominal,D,Cajamarca,Fuera de ANP,,,False,True
