@@ -1,3 +1,6 @@
 fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confianza,daynight,departamento,zona,area,categoria,persistente,valido
 2026-12-31,00:14,2026-12-31,514,-16.40088,-71.66681,VIIRS NOAA-21,NRT,1.35,nominal,N,Arequipa,Fuera de ANP,,,False,True
 2026-12-31,01:12,2026-12-31,612,-16.40481,-71.66782,VIIRS NOAA-20,NRT,0.93,nominal,N,Arequipa,Fuera de ANP,,,False,True
+2026-12-31,12:45,2026-12-31,1745,-15.77901,-73.39146,VIIRS NOAA-21,NRT,1.48,baja,D,Arequipa,Fuera de ANP,,,False,False
+2026-12-31,12:45,2026-12-31,1745,-13.78632,-76.17039,VIIRS NOAA-21,NRT,5.81,nominal,D,Ica,Fuera de ANP,,,True,False
+2026-12-31,12:45,2026-12-31,1745,-13.62735,-76.17837,VIIRS NOAA-21,NRT,9.36,nominal,D,Ica,Fuera de ANP,,,False,True
