@@ -4,3 +4,7 @@ fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confia
 2027-01-02,01:16,2027-01-02,616,-17.49064,-71.35787,VIIRS NOAA-21,NRT,3.38,nominal,N,Moquegua,Fuera de ANP,,,True,False
 2027-01-02,01:16,2027-01-02,616,-17.49215,-71.35946,VIIRS NOAA-21,NRT,1.2,nominal,N,Moquegua,Fuera de ANP,,,True,False
 2027-01-02,01:16,2027-01-02,616,-17.49277,-71.35469,VIIRS NOAA-21,NRT,1.2,nominal,N,Moquegua,Fuera de ANP,,,False,True
+2027-01-02,13:06,2027-01-02,1806,-16.00181,-72.73625,VIIRS NOAA-20,NRT,3.27,baja,D,Arequipa,Fuera de ANP,,,False,False
+2027-01-02,13:06,2027-01-02,1806,-15.20294,-73.5885,VIIRS NOAA-20,NRT,6.84,nominal,D,Ayacucho,Fuera de ANP,,,False,True
+2027-01-02,13:06,2027-01-02,1806,-13.78747,-76.16965,VIIRS NOAA-20,NRT,8.67,nominal,D,Ica,Fuera de ANP,,,True,False
+2027-01-02,13:10,2027-01-02,1810,-2.21251,-73.17242,VIIRS NOAA-20,NRT,4.46,nominal,D,Loreto,Fuera de ANP,,,False,True
