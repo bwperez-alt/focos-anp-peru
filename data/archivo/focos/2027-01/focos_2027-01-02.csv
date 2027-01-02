@@ -1,0 +1,6 @@
+fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confianza,daynight,departamento,zona,area,categoria,persistente,valido
+2027-01-02,01:16,2027-01-02,616,-12.13629,-69.11848,VIIRS NOAA-21,NRT,1.05,nominal,N,Madre de Dios,Fuera de ANP,,,False,True
+2027-01-02,01:16,2027-01-02,616,-13.78699,-76.17057,VIIRS NOAA-21,NRT,1.21,nominal,N,Ica,Fuera de ANP,,,True,False
+2027-01-02,01:16,2027-01-02,616,-17.49064,-71.35787,VIIRS NOAA-21,NRT,3.38,nominal,N,Moquegua,Fuera de ANP,,,True,False
+2027-01-02,01:16,2027-01-02,616,-17.49215,-71.35946,VIIRS NOAA-21,NRT,1.2,nominal,N,Moquegua,Fuera de ANP,,,True,False
+2027-01-02,01:16,2027-01-02,616,-17.49277,-71.35469,VIIRS NOAA-21,NRT,1.2,nominal,N,Moquegua,Fuera de ANP,,,False,True
