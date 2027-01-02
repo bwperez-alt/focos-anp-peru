@@ -1,2 +1,17 @@
 fecha_pe,hora_pe,acq_date,acq_time,latitude,longitude,sensor,producto,frp,confianza,daynight,departamento,zona,area,categoria,persistente,valido
 2027-01-01,12:26,2027-01-01,1726,-17.89354,-69.95966,VIIRS NOAA-21,NRT,2.54,alta,D,Tacna,Fuera de ANP,,,False,True
+2027-01-01,13:23,2027-01-01,1823,-15.18834,-74.20318,VIIRS NOAA-20,NRT,2.88,baja,D,Ayacucho,Fuera de ANP,,,False,False
+2027-01-01,13:25,2027-01-01,1825,-13.78912,-76.17023,VIIRS NOAA-20,NRT,13.39,nominal,D,Ica,Fuera de ANP,,,True,False
+2027-01-01,13:28,2027-01-01,1828,-5.84827,-78.23865,VIIRS NOAA-20,NRT,7.46,nominal,D,Amazonas,Fuera de ANP,,,False,True
+2027-01-01,13:28,2027-01-01,1828,-5.61927,-78.50272,VIIRS NOAA-20,NRT,2.2,nominal,D,Amazonas,Fuera de ANP,,,False,True
+2027-01-01,14:06,2027-01-01,1906,-17.17664,-69.91414,VIIRS NOAA-21,NRT,6.08,nominal,D,Puno,Fuera de ANP,,,False,True
+2027-01-01,14:08,2027-01-01,1908,-16.42519,-72.12614,VIIRS NOAA-21,NRT,5.61,nominal,D,Arequipa,Fuera de ANP,,,False,True
+2027-01-01,14:08,2027-01-01,1908,-13.7859,-76.17117,VIIRS NOAA-21,NRT,23.85,nominal,D,Ica,Fuera de ANP,,,True,False
+2027-01-01,14:10,2027-01-01,1910,-10.48662,-77.9585,VIIRS NOAA-21,NRT,15.66,nominal,D,Ancash,Fuera de ANP,,,False,True
+2027-01-01,14:10,2027-01-01,1910,-9.88639,-76.18438,VIIRS NOAA-21,NRT,3.21,nominal,D,Huanuco,Fuera de ANP,,,False,True
+2027-01-01,14:10,2027-01-01,1910,-9.75269,-78.27095,VIIRS NOAA-21,NRT,24.18,nominal,D,Ancash,Fuera de ANP,,,False,True
+2027-01-01,14:10,2027-01-01,1910,-8.93922,-78.51657,VIIRS NOAA-21,NRT,11.21,nominal,D,Ancash,Fuera de ANP,,,False,True
+2027-01-01,14:10,2027-01-01,1910,-8.93484,-78.51733,VIIRS NOAA-21,NRT,16.2,nominal,D,Ancash,Fuera de ANP,,,False,True
+2027-01-01,14:10,2027-01-01,1910,-8.93556,-78.52154,VIIRS NOAA-21,NRT,16.2,nominal,D,Ancash,Fuera de ANP,,,False,True
+2027-01-01,14:10,2027-01-01,1910,-8.93262,-78.5572,VIIRS NOAA-21,NRT,16.23,nominal,D,Ancash,Fuera de ANP,,,False,True
+2027-01-01,14:10,2027-01-01,1910,-5.38256,-78.73671,VIIRS NOAA-21,NRT,3.32,nominal,D,Cajamarca,Fuera de ANP,,,False,True
